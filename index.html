@@ -8,6 +8,7 @@
 @media(max-width:700px){.hero{background-size:cover,cover,cover,auto 58%;background-position:center,center,center,right bottom}.top{height:auto;min-height:68px;padding:15px 6%;align-items:flex-start;gap:12px;flex-direction:column}nav{gap:12px;flex-wrap:wrap}.account-trigger{padding:8px 10px}.account-menu{top:132px;right:6%}.hero{min-height:650px}.grid,.cards,.rules{grid-template-columns:1fr}.grid{gap:20px}.stats{gap:20px}.join{padding:28px;display:block}.join .btn{margin-top:22px}footer{gap:12px;flex-direction:column}}
 .music-player{position:fixed;right:22px;bottom:22px;z-index:5;display:flex;align-items:center;gap:12px;padding:11px 14px;background:#0b0c0ded;border:1px solid #ed343866;box-shadow:0 12px 38px #0009;backdrop-filter:blur(12px)}.music-player button{width:38px;height:38px;border:0;border-radius:50%;background:var(--gold);color:#090a0b;font-size:15px;font-weight:800;cursor:pointer}.music-meta{display:flex;flex-direction:column;gap:2px}.music-meta strong{font:700 12px 'Barlow Condensed',sans-serif;letter-spacing:.13em}.music-meta small{color:var(--muted);font-size:8px;letter-spacing:.1em}.music-player label{color:var(--muted);font-size:8px;letter-spacing:.1em}.music-player input{width:74px;accent-color:var(--gold)}@media(max-width:700px){.music-player{left:12px;right:12px;bottom:12px;gap:9px}.music-meta{flex:1;min-width:0}.music-meta small{white-space:nowrap}.music-player input{width:62px}}
 .lyrics{position:absolute;right:0;bottom:calc(100% + 10px);width:min(360px,88vw);padding:11px 14px;background:#0b0c0df5;border:1px solid #ed343866;box-shadow:0 12px 38px #0009}.lyrics summary{cursor:pointer;color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.13em;list-style:none}.lyrics summary::-webkit-details-marker{display:none}.lyrics-copy{max-height:290px;overflow:auto;margin-top:8px;color:var(--ink);font-size:11px;line-height:1.55}.lyrics-copy p{margin:0 0 10px}.lyrics-copy strong{display:block;color:var(--gold);margin:7px 0 3px;letter-spacing:.08em}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#090a0b url("aegis-spartan-logo.png") center/cover no-repeat}.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}.hero:after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(9,10,11,.88) 0%,rgba(9,10,11,.64) 48%,rgba(9,10,11,.24) 100%),linear-gradient(0deg,#090a0b 0%,transparent 34%),radial-gradient(ellipse at 82% 55%,rgba(191,23,41,.24),transparent 58%)}.hero-copy{z-index:1}.hero-motion-toggle{position:absolute;right:6%;bottom:18px;z-index:1;padding:8px 11px;border:1px solid #ed3438aa;background:#090a0bbd;color:var(--ink);font-size:9px;font-weight:800;letter-spacing:.1em;cursor:pointer}.hero-motion-toggle:focus-visible{outline:2px solid var(--gold);outline-offset:3px}@media(max-width:700px){.hero:after{background:linear-gradient(90deg,rgba(9,10,11,.77),rgba(9,10,11,.32)),linear-gradient(0deg,#090a0b 0%,transparent 45%)}}@media(prefers-reduced-motion:reduce){.hero-video{display:none}}
 </style>
 </head>
 <body>
@@ -26,7 +27,21 @@
   </form>
   <p class="account-note" id="header-account-note" aria-live="polite"></p>
 </aside>
-<main><section class="hero"><div class="hero-copy"><p class="eyebrow">AEGIS SPARTAN GAMING COMMUNITY · EST. 2026</p><h1>BUILT FOR<br>THE <span>OBJECTIVE.</span></h1><p>Good games. Better teammates. Find your squad and stay for the people.</p><div class="actions"><a class="btn" href="https://discord.gg/FSaa4aRqG" target="_blank" rel="noopener noreferrer">Join the unit ↗</a><a class="btn ghost" href="#roster">Meet the clan leaders</a></div><div class="stats"><div><b>26</b>Clan members</div><div><b>20</b>Active players</div><div><b>10+ HRS</b>Playing time</div></div></div></section><section class="section wrap" id="unit"><div class="grid"><div><p class="eyebrow">01 / Who we are</p><h2>FIND YOUR<br><span>PEOPLE.</span></h2></div><p class="intro">Competitive when it counts. Welcoming every time. We’re a crew of players and good humans who believe the best wins are the ones you earn together—from ranked runs to relaxed weekend lobbies.</p></div></section>
+<main>
+<section class="hero">
+  <video class="hero-video" id="hero-video" muted loop playsinline preload="metadata" poster="aegis-spartan-logo.png" aria-hidden="true" tabindex="-1">
+    <source src="aegis-spartan-clan-bg.mp4" type="video/mp4">
+  </video>
+  <button class="hero-motion-toggle" id="hero-motion-toggle" type="button" aria-pressed="false">PAUSE BACKGROUND VIDEO</button>
+  <div class="hero-copy">
+    <p class="eyebrow">AEGIS SPARTAN GAMING COMMUNITY · EST. 2026</p>
+    <h1>BUILT FOR<br>THE <span>OBJECTIVE.</span></h1>
+    <p>Good games. Better teammates. Find your squad and stay for the people.</p>
+    <div class="actions"><a class="btn" href="https://discord.gg/FSaa4aRqG" target="_blank" rel="noopener noreferrer">Join the unit ↗</a><a class="btn ghost" href="#roster">Meet the clan leaders</a></div>
+    <div class="stats"><div><b>26</b>Clan members</div><div><b>20</b>Active players</div><div><b>10+ HRS</b>Playing time</div></div>
+  </div>
+</section>
+<section class="section wrap" id="unit"><div class="grid"><div><p class="eyebrow">01 / Who we are</p><h2>FIND YOUR<br><span>PEOPLE.</span></h2></div><p class="intro">Competitive when it counts. Welcoming every time. We’re a crew of players and good humans who believe the best wins are the ones you earn together—from ranked runs to relaxed weekend lobbies.</p></div></section>
 <section class="section band" id="roster"><div class="wrap"><p class="eyebrow">02 / The roster</p><h2>CLAN <span>LEADER.</span></h2><div class="cards">
 <article class="card"><span class="num">OWNER</span><h3>KUKU</h3><p>Clan Owner</p><a class="discord-link" href="https://discord.com/users/830719825306189834" target="_blank" rel="noopener noreferrer">DISCORD PROFILE ↗</a></article>
 <article class="card"><span class="num">CLAN MASTER</span><h3>TETSU</h3><p>Clan Master</p><a class="discord-link" href="https://discord.com/users/1284526528637440134" target="_blank" rel="noopener noreferrer">DISCORD PROFILE ↗</a></article>
@@ -76,6 +91,45 @@ themeToggle.addEventListener('click', async () => {
   }
 });
 themeAudio.addEventListener('error', () => { themeStatus.textContent = 'AUDIO COULD NOT LOAD'; });
+const heroVideo = document.querySelector('#hero-video');
+const heroMotionToggle = document.querySelector('#hero-motion-toggle');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+function updateHeroMotionControl() {
+  const isPlaying = !heroVideo.paused;
+  heroMotionToggle.textContent = isPlaying ? 'PAUSE BACKGROUND VIDEO' : 'PLAY BACKGROUND VIDEO';
+  heroMotionToggle.setAttribute('aria-pressed', String(isPlaying));
+}
+
+if (reduceMotion.matches) {
+  heroVideo.pause();
+  updateHeroMotionControl();
+} else {
+  heroVideo.play().then(updateHeroMotionControl).catch((error) => {
+    console.error('Unable to autoplay the clan background video.', error);
+    updateHeroMotionControl();
+  });
+}
+
+heroVideo.addEventListener('error', () => {
+  console.error('Unable to load the clan background video.');
+  heroMotionToggle.textContent = 'BACKGROUND VIDEO UNAVAILABLE';
+  heroMotionToggle.disabled = true;
+});
+
+heroMotionToggle.addEventListener('click', async () => {
+  if (heroVideo.paused) {
+    try {
+      await heroVideo.play();
+    } catch (error) {
+      console.error('Unable to play the clan background video.', error);
+    }
+  } else {
+    heroVideo.pause();
+  }
+  updateHeroMotionControl();
+});
+
 const accountTrigger = document.querySelector('#account-trigger');
 const accountMenu = document.querySelector('#account-menu');
 const headerLoginForm = document.querySelector('#header-login-form');
