@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AEGIS SPARTAN — Design Preview</title>
@@ -45,7 +45,7 @@
 <section class="section band" id="roster"><div class="wrap"><p class="eyebrow">02 / The roster</p><h2>CLAN <span>LEADER.</span></h2><div class="cards">
 <article class="card"><span class="num">OWNER</span><h3>KUKU</h3><p>Clan Owner</p><a class="discord-link" href="https://discord.com/users/830719825306189834" target="_blank" rel="noopener noreferrer">DISCORD PROFILE ↗</a></article>
 <article class="card"><span class="num">CLAN MASTER</span><h3>TETSU</h3><p>Clan Master</p><a class="discord-link" href="https://discord.com/users/1284526528637440134" target="_blank" rel="noopener noreferrer">DISCORD PROFILE ↗</a></article>
-<article class="card"><span class="num">CO-FOUNDER</span><h3>KHAIRO</h3><p>Co-Founder</p><a class="discord-link" href="https://discord.com/users/938062377541312592" target="_blank" rel="noopener noreferrer">DISCORD PROFILE ↗</a></article>
+<article class="card"><span class="num">CO-FOUNDER</span><h3>KH4IRO</h3><p>Co-Founder</p><a class="discord-link" href="https://discord.com/users/938062377541312592" target="_blank" rel="noopener noreferrer">DISCORD PROFILE ↗</a></article>
 <article class="card"><span class="num">CO-FOUNDER</span><h3>NACHT</h3><p>Co-Founder</p><a class="discord-link" href="https://discord.com/users/1558738490701774941" target="_blank" rel="noopener noreferrer">DISCORD PROFILE ↗</a></article>
 <article class="card"><span class="num">CO-FOUNDER</span><h3>GIZMO</h3><p>Co-Founder</p><a class="discord-link" href="https://discord.com/users/1178369500299673631" target="_blank" rel="noopener noreferrer">DISCORD PROFILE ↗</a></article>
 </div></div></section>
@@ -157,14 +157,198 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
-headerLoginForm.addEventListener('submit', (event) => {
+
+</script>
+<script type="module">
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+
+const supabase = createClient(
+  "https://qoakrptqsazwaetedazw.supabase.co",
+  "sb_publishable_9nvBGuEC7UDvcaKDjbgpcw_Z71YJj_Z"
+);
+
+const loginForm = document.querySelector("#header-login-form");
+const emailInput = document.querySelector("#header-email");
+const passwordInput = document.querySelector("#header-password");
+const createButton = document.querySelector("#header-create");
+const accountNote = document.querySelector("#header-account-note");
+const accountTrigger = document.querySelector("#account-trigger");
+
+const sessionPanel = document.createElement("div");
+sessionPanel.hidden = true;
+sessionPanel.innerHTML = `
+  <p class="account-note" id="session-status" aria-live="polite"></p>
+  <div class="account-actions">
+    <button class="account-login" id="session-start" type="button">Start session</button>
+    <button class="account-create" id="session-end" type="button">End session</button>
+  </div>
+  <div class="account-actions">
+    <button class="account-create" id="session-logout" type="button">Log out</button>
+  </div>
+`;
+accountNote.after(sessionPanel);
+
+const sessionStatus = sessionPanel.querySelector("#session-status");
+const startButton = sessionPanel.querySelector("#session-start");
+const endButton = sessionPanel.querySelector("#session-end");
+const logoutButton = sessionPanel.querySelector("#session-logout");
+
+let currentUser = null;
+let activeSession = null;
+
+function formatDuration(startedAt, endedAt) {
+  const seconds = Math.max(
+    0,
+    Math.floor((Date.parse(endedAt) - Date.parse(startedAt)) / 1000)
+  );
+  const hours = Math.floor(seconds / 3600);
+  const minutes = Math.floor((seconds % 3600) / 60);
+  return `${hours}h ${minutes}m`;
+}
+
+function updateSessionButtons() {
+  startButton.disabled = Boolean(activeSession);
+  endButton.disabled = !activeSession;
+}
+
+async function loadActiveSession() {
+  const { data, error } = await supabase
+    .from("player_sessions")
+    .select("id, started_at")
+    .eq("player_id", currentUser.id)
+    .is("ended_at", null)
+    .maybeSingle();
+
+  if (error) {
+    sessionStatus.textContent = `Could not load session: ${error.message}`;
+    return;
+  }
+
+  activeSession = data;
+  sessionStatus.textContent = activeSession
+    ? `Session started ${new Date(activeSession.started_at).toLocaleString()}`
+    : "No active session.";
+  updateSessionButtons();
+}
+
+async function showUser(user) {
+  currentUser = user;
+  loginForm.hidden = Boolean(user);
+  createButton.hidden = Boolean(user);
+  sessionPanel.hidden = !user;
+  accountTrigger.textContent = user ? "ACCOUNT ↗" : "LOG IN ↗";
+
+  if (user) {
+    accountNote.textContent = "";
+    await loadActiveSession();
+  } else {
+    activeSession = null;
+    sessionStatus.textContent = "";
+    updateSessionButtons();
+  }
+}
+
+loginForm.addEventListener("submit", async (event) => {
   event.preventDefault();
-  headerAccountNote.textContent = 'Account services will open here after login is configured.';
+  accountNote.textContent = "Logging in…";
+
+  const { data, error } = await supabase.auth.signInWithPassword({
+    email: emailInput.value.trim(),
+    password: passwordInput.value
+  });
+
+  if (error) {
+    accountNote.textContent = error.message;
+    return;
+  }
+
+  await showUser(data.user);
 });
 
-document.querySelector('#header-create').addEventListener('click', () => {
-  headerAccountNote.textContent = 'Account creation will open here after signup is configured.';
+createButton.addEventListener("click", async () => {
+  accountNote.textContent = "Creating account…";
+
+  const { data, error } = await supabase.auth.signUp({
+    email: emailInput.value.trim(),
+    password: passwordInput.value,
+    options: {
+      emailRedirectTo: window.location.origin + window.location.pathname
+    }
+  });
+
+  if (error) {
+    accountNote.textContent = error.message;
+  } else if (data.session) {
+    await showUser(data.user);
+  } else {
+    accountNote.textContent = "Check your email to confirm your account, then log in.";
+  }
 });
+
+startButton.addEventListener("click", async () => {
+  if (!currentUser) return;
+
+  const { data, error } = await supabase
+    .from("player_sessions")
+    .insert({ player_id: currentUser.id })
+    .select("id, started_at")
+    .single();
+
+  if (error) {
+    sessionStatus.textContent = `Could not start session: ${error.message}`;
+    return;
+  }
+
+  activeSession = data;
+  sessionStatus.textContent = `Session started ${new Date(data.started_at).toLocaleString()}`;
+  updateSessionButtons();
+});
+
+endButton.addEventListener("click", async () => {
+  if (!currentUser || !activeSession) return;
+
+  const endedAt = new Date().toISOString();
+  const { data, error } = await supabase
+    .from("player_sessions")
+    .update({ ended_at: endedAt })
+    .eq("id", activeSession.id)
+    .eq("player_id", currentUser.id)
+    .select("started_at")
+    .single();
+
+  if (error) {
+    sessionStatus.textContent = `Could not end session: ${error.message}`;
+    return;
+  }
+
+  const duration = formatDuration(data.started_at, endedAt);
+  activeSession = null;
+  sessionStatus.textContent = `Session ended. Recorded ${duration}.`;
+  updateSessionButtons();
+});
+
+logoutButton.addEventListener("click", async () => {
+  if (activeSession) {
+    sessionStatus.textContent = "End your active session before logging out.";
+    return;
+  }
+
+  const { error } = await supabase.auth.signOut();
+  if (error) {
+    sessionStatus.textContent = `Could not log out: ${error.message}`;
+    return;
+  }
+
+  await showUser(null);
+  accountNote.textContent = "Logged out.";
+});
+
+const { data, error } = await supabase.auth.getSession();
+if (error) {
+  accountNote.textContent = error.message;
+} else {
+  await showUser(data.session?.user ?? null);
+}
 </script>
 </body></html>
 
