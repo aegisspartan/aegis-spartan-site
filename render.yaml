@@ -1,0 +1,16 @@
+services:
+  - type: worker
+    name: aegis-spartan-discord-tracker
+    runtime: node
+    rootDir: discord-bot
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DISCORD_BOT_TOKEN
+        sync: false
+      - key: DISCORD_GUILD_IDS
+        sync: false
+      - key: SUPABASE_URL
+        value: https://qoakrptqsazwaetedazw.supabase.co
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
