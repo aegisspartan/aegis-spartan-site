@@ -1,0 +1,17 @@
+{
+  "name": "aegis-spartan-discord-tracker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.50.0",
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7"
+  }
+}

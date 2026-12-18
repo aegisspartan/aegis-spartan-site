@@ -67,9 +67,9 @@ CREATE POLICY player_profiles_owner_update
   WITH CHECK (user_id = (SELECT auth.uid()));
 
 REVOKE ALL ON TABLE public.player_profiles FROM PUBLIC, anon, authenticated;
-GRANT SELECT (user_id, discord_username, games, avatar_path, current_rank, previous_rank) ON public.player_profiles TO authenticated;
-GRANT INSERT (discord_username, games, avatar_path, current_rank, previous_rank) ON public.player_profiles TO authenticated;
-GRANT UPDATE (discord_username, games, avatar_path, current_rank, previous_rank) ON public.player_profiles TO authenticated;
+GRANT SELECT (user_id, discord_username, games, avatar_path) ON public.player_profiles TO authenticated;
+GRANT INSERT (discord_username, games, avatar_path) ON public.player_profiles TO authenticated;
+GRANT UPDATE (discord_username, games, avatar_path) ON public.player_profiles TO authenticated;
 
 INSERT INTO storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
 VALUES ('player-avatars', 'player-avatars', true, 5242880, ARRAY['image/jpeg', 'image/png', 'image/webp'])
@@ -197,7 +197,12 @@ AS $$
       profile.discord_username,
       profile.games,
       profile.avatar_path,
-      profile.current_rank,
+      CASE
+        WHEN floor(coalesce(session.total_seconds, 0)::numeric / 3600) >= 50 THEN 'Elite'
+        WHEN floor(coalesce(session.total_seconds, 0)::numeric / 3600) >= 25 THEN 'Vanguard'
+        WHEN floor(coalesce(session.total_seconds, 0)::numeric / 3600) >= 10 THEN 'Spartan'
+        ELSE 'Recruit'
+      END AS current_rank,
       profile.previous_rank,
       floor(coalesce(session.total_seconds, 0)::numeric / 3600)::bigint AS total_hours,
       floor(coalesce(session.total_seconds, 0)::numeric / 3600)::integer AS points,

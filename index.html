@@ -6,16 +6,22 @@
 <style>
 :root{--bg:#090a0b;--panel:#111314;--gold:#ed3438;--ink:#f2f0eb;--muted:#a8a69e;--line:#ffffff20}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 'DM Sans',Arial,sans-serif}.wrap{width:min(1120px,88%);margin:auto}a{color:inherit;text-decoration:none}.top{height:74px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:absolute;inset:0 0 auto;z-index:2;background:#090a0bb3}.brand{display:flex;align-items:center;gap:10px;font:800 24px 'Barlow Condensed',sans-serif;letter-spacing:.13em;color:var(--gold)}.brand img{width:46px;height:46px;object-fit:contain;border-radius:50%}nav{display:flex;gap:28px;font-size:10px;font-weight:700;letter-spacing:.13em;align-items:center}nav a:hover{color:var(--gold)}.account-trigger{border:1px solid var(--gold);border-radius:0;background:transparent;color:var(--gold);padding:9px 12px;font-size:10px;font-weight:800;letter-spacing:.12em;cursor:pointer}.account-menu{position:fixed;top:84px;right:6%;z-index:6;width:min(300px,88vw);padding:18px;background:#0d0f10f5;border:1px solid #ed343866;box-shadow:0 16px 44px #000b}.account-menu[hidden]{display:none}.account-menu h3{font:800 24px 'Barlow Condensed',sans-serif;margin:0 0 12px}.account-menu label{display:block;margin:9px 0 4px;font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.account-menu input{width:100%;padding:10px;border:1px solid var(--line);border-radius:0;background:#17191a;color:var(--ink)}.account-menu input:focus{outline:1px solid var(--gold)}.account-menu .account-actions{display:flex;gap:8px;margin-top:12px}.account-menu .account-actions button{flex:1;border:0;padding:10px;font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}.account-login{background:var(--gold);color:#090a0b}.account-create{background:#17191a;color:var(--gold);border:1px solid #ed343866!important}.account-note{min-height:18px;margin:8px 0 0;color:var(--muted);font-size:10px}.hero{min-height:690px;display:flex;align-items:center;padding:120px 6% 80px;background-color:#090a0b;background-image:linear-gradient(90deg,#090a0bf5 0%,#090a0bdc 42%,#090a0b45 100%),linear-gradient(0deg,#090a0b 0%,transparent 35%),radial-gradient(ellipse at 82% 55%,#bf172955,transparent 58%),url("aegis-spartan-logo.png");background-repeat:no-repeat,no-repeat,no-repeat,no-repeat;background-position:center,center,center,right center;background-size:cover,cover,cover,auto 100%}.hero-copy{max-width:650px;position:relative;z-index:1}.eyebrow{font-size:10px;font-weight:700;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}.hero h1{font:900 clamp(76px,12vw,142px)/.79 'Barlow Condensed',Impact,sans-serif;letter-spacing:-.02em;margin:28px 0}.hero h1 span{color:var(--gold)}.hero p:not(.eyebrow){max-width:450px;color:#d0cec8;font-size:17px}.actions{display:flex;gap:12px;margin-top:30px}.btn{display:inline-flex;padding:13px 20px;align-items:center;justify-content:center;background:var(--gold);color:#101112;font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.btn.ghost{color:var(--gold);background:#10111277;border:1px solid #ed343888}.stats{display:flex;gap:34px;margin-top:52px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.1em}.stats b{font:700 26px 'Barlow Condensed',sans-serif;color:var(--ink);display:block}.section{padding:82px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}h2{font:800 clamp(48px,7vw,78px)/.88 'Barlow Condensed',sans-serif;margin:12px 0 20px}h2 span{color:var(--gold)}.intro{max-width:500px;color:var(--muted)}.band{background:var(--panel)}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:34px}.card{min-height:180px;padding:23px;background:linear-gradient(145deg,#191c1d,#101112);border:1px solid var(--line);position:relative;overflow:hidden}.card:after{content:'';position:absolute;width:110px;height:110px;border:1px solid #ed343827;border-radius:50%;right:-25px;bottom:-45px}.num{color:var(--gold);font:700 12px 'Barlow Condensed',sans-serif;letter-spacing:.15em}.card h3{margin:30px 0 4px;font:800 32px 'Barlow Condensed',sans-serif}.card p{margin:0;color:var(--muted);font-size:12px}.discord-link{display:inline-block;margin-top:18px;color:var(--gold);font-size:9px;font-weight:700;letter-spacing:.1em}.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 22px;margin-top:35px}.rule{border-top:1px solid var(--gold);padding-top:15px;color:var(--muted);font-size:13px}.rule b{display:block;color:var(--ink);font:700 20px 'Barlow Condensed',sans-serif;margin-bottom:8px}.join{background:linear-gradient(90deg,#111314,#171714);padding:56px;display:flex;justify-content:space-between;align-items:center;border:1px solid #ed34384d}.join h2{font-size:52px;margin:0}.join p{color:var(--muted);margin:8px 0 0}footer{padding:28px 6%;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:var(--muted);font-size:10px;letter-spacing:.1em}
 @media(max-width:700px){.hero{background-size:cover,cover,cover,auto 58%;background-position:center,center,center,right bottom}.top{height:auto;min-height:68px;padding:15px 6%;align-items:flex-start;gap:12px;flex-direction:column}nav{gap:12px;flex-wrap:wrap}.account-trigger{padding:8px 10px}.account-menu{top:132px;right:6%}.hero{min-height:650px}.grid,.cards,.rules{grid-template-columns:1fr}.grid{gap:20px}.stats{gap:20px}.join{padding:28px;display:block}.join .btn{margin-top:22px}footer{gap:12px;flex-direction:column}}
+.account-forgot-password{display:block;margin:10px 0 0 auto;padding:0;border:0;background:transparent;color:var(--gold);font-size:10px;text-decoration:underline;cursor:pointer}.account-recovery-form[hidden]{display:none}
 .music-player{position:fixed;right:22px;bottom:22px;z-index:5;display:flex;align-items:center;gap:12px;padding:11px 14px;background:#0b0c0ded;border:1px solid #ed343866;box-shadow:0 12px 38px #0009;backdrop-filter:blur(12px)}.music-player button{width:38px;height:38px;border:0;border-radius:50%;background:var(--gold);color:#090a0b;font-size:15px;font-weight:800;cursor:pointer}.music-meta{display:flex;flex-direction:column;gap:2px}.music-meta strong{font:700 12px 'Barlow Condensed',sans-serif;letter-spacing:.13em}.music-meta small{color:var(--muted);font-size:8px;letter-spacing:.1em}.music-player label{color:var(--muted);font-size:8px;letter-spacing:.1em}.music-player input{width:74px;accent-color:var(--gold)}@media(max-width:700px){.music-player{left:12px;right:12px;bottom:12px;gap:9px}.music-meta{flex:1;min-width:0}.music-meta small{white-space:nowrap}.music-player input{width:62px}}
 .lyrics{position:absolute;right:0;bottom:calc(100% + 10px);width:min(360px,88vw);padding:11px 14px;background:#0b0c0df5;border:1px solid #ed343866;box-shadow:0 12px 38px #0009}.lyrics summary{cursor:pointer;color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.13em;list-style:none}.lyrics summary::-webkit-details-marker{display:none}.lyrics-copy{max-height:290px;overflow:auto;margin-top:8px;color:var(--ink);font-size:11px;line-height:1.55}.lyrics-copy p{margin:0 0 10px}.lyrics-copy strong{display:block;color:var(--gold);margin:7px 0 3px;letter-spacing:.08em}
 .hero{position:relative;isolation:isolate;overflow:hidden;background:#090a0b url("aegis-spartan-logo.png") center/cover no-repeat}.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}.hero:after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(9,10,11,.88) 0%,rgba(9,10,11,.64) 48%,rgba(9,10,11,.24) 100%),linear-gradient(0deg,#090a0b 0%,transparent 34%),radial-gradient(ellipse at 82% 55%,rgba(191,23,41,.24),transparent 58%)}.hero-copy{z-index:1}.hero-motion-toggle{position:absolute;right:6%;bottom:18px;z-index:1;padding:8px 11px;border:1px solid #ed3438aa;background:#090a0bbd;color:var(--ink);font-size:9px;font-weight:800;letter-spacing:.1em;cursor:pointer}.hero-motion-toggle:focus-visible{outline:2px solid var(--gold);outline-offset:3px}@media(max-width:700px){.hero:after{background:linear-gradient(90deg,rgba(9,10,11,.77),rgba(9,10,11,.32)),linear-gradient(0deg,#090a0b 0%,transparent 45%)}}@media(prefers-reduced-motion:reduce){.hero-video{display:none}}
 .player-section{scroll-margin-top:30px}.player-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:30px 0}.player-panel{padding:26px;background:linear-gradient(145deg,#191c1d,#101112);border:1px solid var(--line)}#my-player-profile>.player-panel{padding:0;border:0;background:transparent}.player-panel h3{margin:8px 0 12px;font:800 30px 'Barlow Condensed',sans-serif}.player-panel p{color:var(--muted)}.player-panel label{display:block;margin:15px 0 6px;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.player-panel input,.player-panel select{width:100%;padding:11px;border:1px solid var(--line);border-radius:0;background:#17191a;color:var(--ink);font:inherit}.player-panel select[multiple]{min-height:105px}.player-panel input:focus,.player-panel select:focus{outline:1px solid var(--gold)}.player-panel .hint{margin:7px 0;font-size:11px}.player-panel button{margin-top:16px;border:0;padding:13px 20px;background:var(--gold);color:#101112;font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;cursor:pointer}.player-panel button:disabled{opacity:.55;cursor:wait}.profile-status,.leaderboard-status{min-height:20px;margin:12px 0 0;color:var(--muted);font-size:12px}.player-profile-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.player-profile-head h3{margin:5px 0}.player-position{color:var(--gold);font:800 24px 'Barlow Condensed',sans-serif;white-space:nowrap}.player-games,.achievement-list{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0}.player-chip,.achievement-chip{padding:5px 9px;border:1px solid #ed34384d;color:var(--ink);font-size:10px;letter-spacing:.04em}.player-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}.player-stats div{padding:10px;background:#090a0b80}.player-stats dt{color:var(--muted);font-size:9px;letter-spacing:.08em;text-transform:uppercase}.player-stats dd{margin:3px 0 0;font:700 19px 'Barlow Condensed',sans-serif}.leaderboard{margin-top:36px}.leaderboard-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0 0;padding:0;list-style:none}.leaderboard-list li{min-width:0}.leaderboard-list .player-panel{height:100%;padding:18px}.leaderboard-list .player-profile-head h3{font-size:25px;overflow-wrap:anywhere}.leaderboard-list .player-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.leaderboard-list .player-stats div:last-child{grid-column:1/-1}@media(max-width:700px){.player-layout,.leaderboard-list{grid-template-columns:1fr}.player-panel{padding:20px}.player-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .profile-avatar{width:64px;height:64px;flex:0 0 64px;border:2px solid #ed343866;border-radius:50%;object-fit:cover;background:#090a0b}.player-identity{display:flex;align-items:center;gap:12px;min-width:0}.player-identity h3{overflow-wrap:anywhere}.profile-editor-avatar{display:flex;align-items:center;gap:14px;margin:14px 0}.profile-editor-avatar .profile-avatar{width:88px;height:88px;flex-basis:88px}.profile-avatar[hidden]{display:none}
 .community-posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:24px}.community-post{padding:24px;background:linear-gradient(145deg,#191c1d,#101112);border:1px solid var(--line)}.community-post h3{margin:8px 0;font:800 30px 'Barlow Condensed',sans-serif;overflow-wrap:anywhere}.community-post-body{white-space:pre-wrap;color:var(--muted)}.community-post-date{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.08em}.community-post-actions{display:flex;gap:8px;margin-top:18px}.community-post-actions button,.admin-post-form button{border:0;padding:10px 14px;background:var(--gold);color:#101112;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}.community-post-actions .delete-post{background:#17191a;color:var(--gold);border:1px solid #ed343866}.admin-post-panel{max-width:760px;margin-top:42px;padding:26px;background:#0b0c0d;border:1px solid #ed343866}.admin-post-panel[hidden]{display:none}.admin-post-form label{display:block;margin:15px 0 6px;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.admin-post-form input,.admin-post-form select,.admin-post-form textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:0;background:#17191a;color:var(--ink);font:inherit}.admin-post-form textarea{min-height:145px;resize:vertical}.admin-post-form input:focus,.admin-post-form select:focus,.admin-post-form textarea:focus{outline:1px solid var(--gold)}.admin-post-form .admin-form-actions{display:flex;gap:10px;flex-wrap:wrap}.admin-post-form .secondary-button{background:#17191a;color:var(--gold);border:1px solid #ed343866}.community-status{min-height:20px;margin-top:12px;color:var(--muted);font-size:12px}
+.discord-tracking{margin-top:24px;padding-top:16px;border-top:1px solid var(--line)}.discord-tracking .eyebrow{margin-bottom:6px}.discord-unlink{background:#17191a!important;color:var(--gold)!important;border:1px solid #ed343866!important}
+.highlight-grid,.highlight-admin-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:24px}.highlight-card{min-width:0;padding:16px;background:linear-gradient(145deg,#191c1d,#101112);border:1px solid var(--line)}.highlight-card h3{margin:12px 0 6px;font:800 26px 'Barlow Condensed',sans-serif;overflow-wrap:anywhere}.highlight-card p{color:var(--muted)}.highlight-media{display:grid;width:100%;aspect-ratio:16/9;place-items:center;overflow:hidden;background:#090a0b;border:1px solid #ffffff20;color:var(--gold);font-size:10px;font-weight:800;letter-spacing:.1em;text-align:center}.highlight-media img{width:100%;height:100%;object-fit:cover}.highlight-media a{color:var(--gold);text-decoration:underline}.highlight-status-chip{display:inline-block;margin-top:8px;padding:4px 8px;border:1px solid #ed343866;color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.highlight-card-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.highlight-card-actions button{margin-top:0;padding:9px 12px}.highlight-card-actions .secondary-button{background:#17191a;color:var(--gold);border:1px solid #ed343866}.highlight-submit-panel{max-width:760px;margin:32px 0;padding:26px;background:#0b0c0d;border:1px solid #ed343866}.highlight-submit-panel[hidden],.highlight-admin-panel[hidden]{display:none}.highlight-submit-form label{display:block;margin:15px 0 6px;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.highlight-submit-form input,.highlight-submit-form select,.highlight-submit-form textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:0;background:#17191a;color:var(--ink);font:inherit}.highlight-submit-form textarea{min-height:90px;resize:vertical}.highlight-submit-form input:focus,.highlight-submit-form select:focus,.highlight-submit-form textarea:focus{outline:1px solid var(--gold)}.highlight-admin-panel{margin-top:36px;padding:26px;background:#0b0c0d;border:1px solid #ed343866}
+.highlight-media iframe{width:100%;height:100%;border:0}
+.highlight-source-link{display:inline-block;margin-top:10px;color:var(--gold);font-size:11px;font-weight:700;text-decoration:underline}
+@media(max-width:700px){.highlight-grid,.highlight-admin-list{grid-template-columns:1fr}.highlight-submit-panel,.highlight-admin-panel{padding:20px}}
 </style>
 </head>
 <body>
-<header class="top"><a class="brand" href="#"><img src="aegis-spartan-logo.png" alt=""><span>AEGIS SPARTAN</span></a><nav><a href="#unit">THE UNIT</a><a href="#roster">ROSTER</a><a href="#players">PLAYERS</a><a href="#announcements">UPDATES</a><a href="#standard">THE STANDARD</a><button class="account-trigger" id="account-trigger" type="button" aria-controls="account-menu" aria-expanded="false">LOG IN ↗</button></nav></header>
+<header class="top"><a class="brand" href="#"><img src="aegis-spartan-logo.png" alt=""><span>AEGIS SPARTAN</span></a><nav><a href="#unit">THE UNIT</a><a href="#roster">ROSTER</a><a href="#players">PLAYERS</a><a href="#announcements">UPDATES</a><a href="#highlights">HIGHLIGHTS</a><a href="#standard">THE STANDARD</a><button class="account-trigger" id="account-trigger" type="button" aria-controls="account-menu" aria-expanded="false">LOG IN ↗</button></nav></header>
 <aside class="account-menu" id="account-menu" aria-label="Player login" hidden>
   <h3>PLAYER <span style="color:var(--gold)">LOGIN</span></h3>
   <form id="header-login-form">
@@ -26,6 +32,16 @@
     <div class="account-actions">
       <button class="account-login" type="submit">Log in</button>
       <button class="account-create" id="header-create" type="button">Create</button>
+    </div>
+    <button class="account-forgot-password" id="header-forgot-password" type="button">Forgot password?</button>
+  </form>
+  <form class="account-recovery-form" id="password-update-form" hidden>
+    <label for="new-account-password">New password</label>
+    <input id="new-account-password" type="password" minlength="6" autocomplete="new-password" required>
+    <label for="confirm-account-password">Confirm new password</label>
+    <input id="confirm-account-password" type="password" minlength="6" autocomplete="new-password" required>
+    <div class="account-actions">
+      <button class="account-login" type="submit">Update password</button>
     </div>
   </form>
   <p class="account-note" id="header-account-note" aria-live="polite"></p>
@@ -67,19 +83,7 @@
         <input id="profile-avatar-file" name="avatar" type="file" accept="image/png,image/jpeg,image/webp">
         <label for="profile-discord">Discord username</label>
         <input id="profile-discord" name="discord_username" type="text" maxlength="32" autocomplete="off" required>
-        <label for="profile-current-rank">Current rank</label>
-        <select id="profile-current-rank" name="current_rank" required>
-          <option value="">Choose your current rank</option>
-          <option>Bronze</option><option>Silver</option><option>Gold</option>
-          <option>Platinum</option><option>Diamond</option><option>Grandmaster</option>
-        </select>
-        <label for="profile-previous-rank">Previous rank</label>
-        <select id="profile-previous-rank" name="previous_rank">
-          <option value="">No previous rank</option>
-          <option>Bronze</option><option>Silver</option><option>Gold</option>
-          <option>Platinum</option><option>Diamond</option><option>Grandmaster</option>
-        </select>
-        <p class="hint">Rank history is self-reported. Leave previous rank blank if this is your first rank.</p>
+        <p class="hint">Earn rank automatically: Recruit (0–9 hours), Spartan (10–24), Vanguard (25–49), Elite (50+).</p>
         <label for="profile-games">Games you play</label>
         <select id="profile-games" name="games" multiple size="3" required>
           <option value="ROS ORIGIN">ROS ORIGIN</option>
@@ -88,12 +92,23 @@
         </select>
         <p class="hint">Select every game you play.</p>
         <button id="profile-save" type="submit">Save profile</button>
+        <div class="discord-tracking">
+          <p class="eyebrow">OPTIONAL AUTOMATIC TRACKING</p>
+          <p class="hint">Link Discord to record ROS Origin time while Discord shows you playing. This tracks game activity, not verified match time.</p>
+          <div id="discord-link-controls" hidden>
+            <label for="discord-link-code">One-time code from Discord's /link command</label>
+            <input id="discord-link-code" type="text" maxlength="48" autocomplete="off" spellcheck="false">
+            <button id="discord-link-button" type="button">Link Discord</button>
+            <button id="discord-unlink-button" class="discord-unlink" type="button" hidden>Unlink Discord</button>
+          </div>
+          <p class="profile-status" id="discord-link-status" role="status" aria-live="polite"></p>
+        </div>
       </form>
       <p class="profile-status" id="profile-status" role="status" aria-live="polite"></p>
     </article>
     <article class="player-panel" id="my-player-profile" aria-live="polite"><p class="eyebrow">YOUR STATS</p><h3>Sign in to view your player profile.</h3></article>
   </div>
-  <div class="leaderboard"><p class="eyebrow">COMMUNITY STANDINGS</p><h2>SPARTAN <span>LEADERBOARD.</span></h2><p class="intro">Points are earned from recorded play time; rank history is selected by each player. Ranks: Bronze, Silver, Gold, Platinum, Diamond, Grandmaster.</p><p class="leaderboard-status" id="leaderboard-status" role="status" aria-live="polite">Loading player rankings…</p><ol class="leaderboard-list" id="leaderboard-list"></ol></div>
+  <div class="leaderboard"><p class="eyebrow">COMMUNITY STANDINGS</p><h2>SPARTAN <span>LEADERBOARD.</span></h2><p class="intro">Earn 1 point per recorded hour. Ranks: Recruit (0–9 hours), Spartan (10–24), Vanguard (25–49), Elite (50+). Achievements unlock at 1, 10, 50, and 100 hours.</p><p class="leaderboard-status" id="leaderboard-status" role="status" aria-live="polite">Loading player rankings…</p><ol class="leaderboard-list" id="leaderboard-list"></ol></div>
 </div></section>
 <section class="section wrap player-section" id="announcements"><p class="eyebrow">05 / COMMUNITY BOARD</p><h2>EVENTS &amp; <span>UPDATES.</span></h2><p class="intro">Upcoming events, tournaments, and announcements from AEGIS SPARTAN.</p><p class="community-status" id="community-post-status" role="status" aria-live="polite">Loading community updates…</p><div class="community-posts" id="community-posts"></div>
   <article class="admin-post-panel" id="admin-post-panel" hidden>
@@ -119,7 +134,54 @@
     <p class="community-status" id="admin-post-status" role="status" aria-live="polite"></p>
   </article>
 </section>
-<section class="section band" id="join"><div class="wrap"><div class="join"><div><p class="eyebrow">04 / Player access</p><h2>READY TO <span>SQUAD UP?</span></h2><p>Create your player account and find your people.</p></div><a class="btn" href="https://discord.gg/FSaa4aRqG" target="_blank" rel="noopener noreferrer">Join AEGIS SPARTAN ↗</a></div></div></section></main>
+<section class="section band player-section" id="highlights"><div class="wrap">
+  <p class="eyebrow">06 / COMMUNITY HIGHLIGHTS</p>
+  <h2>SPARTAN <span>HIGHLIGHTS.</span></h2>
+  <p class="intro">Share screenshots and YouTube, TikTok, or Facebook clips. Approved highlights are visible to everyone and videos play right here.</p>
+  <p class="community-status" id="highlights-status" role="status" aria-live="polite">Loading approved highlights…</p>
+  <div class="highlight-grid" id="highlights-grid"></div>
+  <article class="highlight-submit-panel" id="highlight-submit-panel">
+    <p class="eyebrow">SUBMIT A HIGHLIGHT</p>
+    <h3>YOUR MOMENT. THE SQUAD.</h3>
+    <p id="highlight-access-note" class="hint">Log in and save a player profile to submit. Only approved highlights are public. Share only media you have permission to post.</p>
+    <form class="highlight-submit-form" id="highlight-submit-form" hidden>
+      <label for="highlight-title">Title</label>
+      <input id="highlight-title" type="text" maxlength="100" required>
+      <label for="highlight-caption">Caption (optional)</label>
+      <textarea id="highlight-caption" maxlength="500"></textarea>
+      <label for="highlight-media-type">Highlight type</label>
+      <select id="highlight-media-type">
+        <option value="image">Screenshot</option>
+        <option value="youtube">YouTube video link</option>
+        <option value="tiktok">TikTok video link</option>
+        <option value="facebook">Facebook video link</option>
+      </select>
+      <div id="highlight-image-field">
+        <label for="highlight-image">Screenshot (JPG, PNG, or WebP; up to 5 MB)</label>
+        <input id="highlight-image" type="file" accept="image/jpeg,image/png,image/webp">
+      </div>
+      <div id="highlight-video-field" hidden>
+        <label id="highlight-video-url-label" for="highlight-video-url">Video link</label>
+        <input id="highlight-video-url" type="url" maxlength="500" placeholder="https://..." autocomplete="url">
+      </div>
+      <p class="hint">Do not upload private messages, personal information, or images you don’t have permission to share. Submissions are reviewed before appearing here.</p>
+      <button id="highlight-submit-button" type="submit">Submit for review</button>
+    </form>
+    <p class="community-status" id="highlight-submit-status" role="status" aria-live="polite"></p>
+    <div id="my-highlights-panel" hidden>
+      <p class="eyebrow">YOUR SUBMISSIONS</p>
+      <p class="community-status" id="my-highlights-status" role="status" aria-live="polite"></p>
+      <div class="highlight-grid" id="my-highlights-grid"></div>
+    </div>
+  </article>
+  <article class="highlight-admin-panel" id="highlight-admin-panel" hidden>
+    <p class="eyebrow">ADMIN REVIEW</p>
+    <h3>HIGHLIGHTS QUEUE</h3>
+    <p class="community-status" id="highlight-admin-status" role="status" aria-live="polite"></p>
+    <div class="highlight-admin-list" id="highlight-admin-list"></div>
+  </article>
+</div></section>
+<section class="section band" id="join"><div class="wrap"><div class="join"><div><p class="eyebrow">07 / Player access</p><h2>READY TO <span>SQUAD UP?</span></h2><p>Create your player account and find your people.</p></div><a class="btn" href="https://discord.gg/FSaa4aRqG" target="_blank" rel="noopener noreferrer">Join AEGIS SPARTAN ↗</a></div></div></section></main>
 <footer><span>© 2026 AEGIS SPARTAN</span><span>PLAY WITH RESPECT.</span></footer>
 <div class="music-player" aria-label="AEGIS SPARTAN original theme player"><button id="theme-toggle" type="button" aria-pressed="false" aria-label="Play AEGIS SPARTAN anthem"><span id="theme-icon">▶</span></button><div class="music-meta"><strong>AEGIS SPARTAN PHONK</strong><small id="theme-status" aria-live="polite">PHONK · RAP-STYLE VOCALS · FULL SONG</small></div><label for="theme-volume">VOL</label><input id="theme-volume" type="range" min="0" max="1" step="0.05" value="0.55" aria-label="Theme volume"><details class="lyrics"><summary>LYRICS</summary><div class="lyrics-copy">
 <p><strong>[Verse 1]</strong><br>Drop in like a threat<br>Aegis on my chest<br>Helmet locked down<br>I don’t need luck<br>Boots hit hard<br>Mud on the map<br>Hear that crack<br>Then your team go dark<br>Scan the ridge<br>See my name in red<br>Pick up scraps<br>Turn ’em into lead<br>Smoke in the zone<br>I move like a blade<br>One more crate<br>And the whole squad fades</p>
@@ -240,6 +302,10 @@ const loginForm = document.querySelector("#header-login-form");
 const emailInput = document.querySelector("#header-email");
 const passwordInput = document.querySelector("#header-password");
 const createButton = document.querySelector("#header-create");
+const forgotPasswordButton = document.querySelector("#header-forgot-password");
+const passwordUpdateForm = document.querySelector("#password-update-form");
+const newPasswordInput = document.querySelector("#new-account-password");
+const confirmPasswordInput = document.querySelector("#confirm-account-password");
 const accountNote = document.querySelector("#header-account-note");
 const accountTrigger = document.querySelector("#account-trigger");
 const profileForm = document.querySelector("#profile-form");
@@ -247,11 +313,14 @@ const profileAccessNote = document.querySelector("#profile-access-note");
 const profileAvatarInput = document.querySelector("#profile-avatar-file");
 const profileAvatarPreview = document.querySelector("#profile-avatar-preview");
 const profileDiscordInput = document.querySelector("#profile-discord");
-const profileCurrentRank = document.querySelector("#profile-current-rank");
-const profilePreviousRank = document.querySelector("#profile-previous-rank");
 const profileGamesSelect = document.querySelector("#profile-games");
 const profileSaveButton = document.querySelector("#profile-save");
 const profileStatus = document.querySelector("#profile-status");
+const discordLinkControls = document.querySelector("#discord-link-controls");
+const discordLinkCodeInput = document.querySelector("#discord-link-code");
+const discordLinkButton = document.querySelector("#discord-link-button");
+const discordUnlinkButton = document.querySelector("#discord-unlink-button");
+const discordLinkStatus = document.querySelector("#discord-link-status");
 const myPlayerProfile = document.querySelector("#my-player-profile");
 const leaderboardList = document.querySelector("#leaderboard-list");
 const leaderboardStatus = document.querySelector("#leaderboard-status");
@@ -267,6 +336,26 @@ const adminPostBody = document.querySelector("#community-post-body");
 const adminPostSubmit = document.querySelector("#admin-post-submit");
 const adminPostCancel = document.querySelector("#admin-post-cancel");
 const adminPostStatus = document.querySelector("#admin-post-status");
+const highlightsStatus = document.querySelector("#highlights-status");
+const highlightsGrid = document.querySelector("#highlights-grid");
+const highlightAccessNote = document.querySelector("#highlight-access-note");
+const highlightSubmitForm = document.querySelector("#highlight-submit-form");
+const highlightSubmitButton = document.querySelector("#highlight-submit-button");
+const highlightSubmitStatus = document.querySelector("#highlight-submit-status");
+const highlightTitleInput = document.querySelector("#highlight-title");
+const highlightCaptionInput = document.querySelector("#highlight-caption");
+const highlightMediaTypeSelect = document.querySelector("#highlight-media-type");
+const highlightImageField = document.querySelector("#highlight-image-field");
+const highlightImageInput = document.querySelector("#highlight-image");
+const highlightVideoField = document.querySelector("#highlight-video-field");
+const highlightVideoUrlInput = document.querySelector("#highlight-video-url");
+const highlightVideoUrlLabel = document.querySelector("#highlight-video-url-label");
+const myHighlightsPanel = document.querySelector("#my-highlights-panel");
+const myHighlightsStatus = document.querySelector("#my-highlights-status");
+const myHighlightsGrid = document.querySelector("#my-highlights-grid");
+const highlightAdminPanel = document.querySelector("#highlight-admin-panel");
+const highlightAdminStatus = document.querySelector("#highlight-admin-status");
+const highlightAdminList = document.querySelector("#highlight-admin-list");
 
 const sessionPanel = document.createElement("div");
 sessionPanel.hidden = true;
@@ -291,20 +380,33 @@ const logoutButton = sessionPanel.querySelector("#session-logout");
 let currentUser = null;
 let activeSession = null;
 let profileExists = false;
+let discordAccountLinked = false;
+let discordTrackingConfigured = true;
 let profileAvatarPath = null;
 let pendingAvatarFile = null;
 let avatarPreviewUrl = null;
 let isCommunityAdmin = false;
 let editingCommunityPostId = null;
 let communityPosts = [];
+let passwordRecoveryMode = false;
 
 const avatarBucket = "player-avatars";
+const highlightsBucket = "community-highlights";
 const allowedAvatarTypes = new Set(["image/jpeg", "image/png", "image/webp"]);
+const allowedHighlightImageTypes = new Set(["image/jpeg", "image/png", "image/webp"]);
 
 function profileSetupError(error) {
   const message = error?.message || "";
   if (error?.code === "PGRST202" || error?.code === "PGRST205" || /schema cache|does not exist|bucket not found/i.test(message)) {
     return "Player profile setup is missing in Supabase. Run supabase/player_profiles.sql in the SQL Editor, then refresh this page.";
+  }
+  return message || "An unexpected database error occurred.";
+}
+
+function discordTrackingSetupError(error) {
+  const message = error?.message || "";
+  if (error?.code === "PGRST202" || error?.code === "PGRST205" || /schema cache|does not exist/i.test(message)) {
+    return "Automatic Discord tracking is not set up in Supabase yet. Run supabase/discord_game_tracking.sql, then refresh this page.";
   }
   return message || "An unexpected database error occurred.";
 }
@@ -315,6 +417,326 @@ function communitySetupError(error) {
     return "Community posts are not set up in Supabase yet. Run supabase/community_announcements.sql after replacing the admin email placeholder.";
   }
   return message || "An unexpected database error occurred.";
+}
+
+function highlightsSetupError(error) {
+  const message = error?.message || "";
+  if (error?.code === "23514" && error?.constraint === "community_highlights_media_check") {
+    return "This Supabase project needs the social video link update. Run supabase/community_highlights_social_links.sql in the SQL Editor, then try again.";
+  }
+  if (error?.code === "PGRST202" || error?.code === "PGRST205" || /schema cache|does not exist|bucket not found/i.test(message)) {
+    return "Highlights are not set up in Supabase yet. Run supabase/community_highlights.sql after the profile and community setup.";
+  }
+  return message || "An unexpected database error occurred.";
+}
+
+function getSupportedHighlightPlatform(value) {
+  try {
+    const url = new URL(value);
+    const authority = value.match(/^https:\/\/([^/?#]+)/i)?.[1];
+    if (url.protocol !== "https:" || url.username || url.password || url.port || url.hash
+      || !authority || authority.toLowerCase() !== url.hostname) return null;
+    if (url.hostname === "youtu.be" && /^\/[A-Za-z0-9_-]{11}$/.test(url.pathname)) {
+      return "youtube";
+    }
+    if (["youtube.com", "www.youtube.com", "m.youtube.com"].includes(url.hostname)
+      && ((url.pathname === "/watch" && /^[A-Za-z0-9_-]{11}$/.test(url.searchParams.get("v") || ""))
+        || /^\/shorts\/[A-Za-z0-9_-]{11}$/.test(url.pathname))) {
+      return "youtube";
+    }
+
+    if (["tiktok.com", "www.tiktok.com"].includes(url.hostname)
+      && /^\/@[A-Za-z0-9._]+\/video\/[0-9]+\/?$/.test(url.pathname)) {
+      return "tiktok";
+    }
+    if (["vm.tiktok.com", "vt.tiktok.com"].includes(url.hostname)
+      && /^\/[A-Za-z0-9_-]+\/?$/.test(url.pathname)) {
+      return "tiktok";
+    }
+
+    if (["facebook.com", "www.facebook.com", "m.facebook.com"].includes(url.hostname)
+      && (/^\/watch\/?$/.test(url.pathname) && /^[0-9]+$/.test(url.searchParams.get("v") || "")
+        || /^\/reels?\/[A-Za-z0-9._-]+\/?$/.test(url.pathname)
+        || /^\/videos\/[0-9]+\/?$/.test(url.pathname)
+        || /^\/[^/]+\/videos\/[0-9]+\/?$/.test(url.pathname)
+        || /^\/[^/]+\/videos\/[^/]+\/[0-9]+\/?$/.test(url.pathname)
+        || /^\/share\/[vr]\/[A-Za-z0-9._-]+\/?$/.test(url.pathname))) {
+      return "facebook";
+    }
+    if (url.hostname === "fb.watch" && /^\/[A-Za-z0-9_-]+\/?$/.test(url.pathname)) {
+      return "facebook";
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+function getHighlightPlatformLabel(platform) {
+  return { youtube: "YouTube", tiktok: "TikTok", facebook: "Facebook" }[platform] || "video";
+}
+
+function getHighlightEmbedUrl(value, platform) {
+  try {
+    const url = new URL(value);
+    if (platform === "youtube") {
+      const videoId = url.hostname === "youtu.be"
+        ? url.pathname.slice(1)
+        : url.pathname === "/watch"
+          ? url.searchParams.get("v")
+          : url.pathname.match(/^\/shorts\/([A-Za-z0-9_-]{11})$/)?.[1];
+      return videoId ? `https://www.youtube-nocookie.com/embed/${videoId}` : null;
+    }
+    if (platform === "tiktok") {
+      const videoId = url.pathname.match(/^\/@[^/]+\/video\/([0-9]+)\/?$/)?.[1];
+      return videoId ? `https://www.tiktok.com/player/v1/${videoId}` : null;
+    }
+    if (platform === "facebook") {
+      return `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(url.href)}&show_text=false`;
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+function updateHighlightSubmitAccess() {
+  const canSubmit = Boolean(currentUser && profileExists);
+  highlightSubmitForm.hidden = !canSubmit;
+  myHighlightsPanel.hidden = !currentUser;
+  if (!currentUser) {
+    highlightAccessNote.textContent = "Log in and save a player profile to submit. Only approved highlights are public. Share only media you have permission to post.";
+  } else if (!profileExists) {
+    highlightAccessNote.textContent = "Save your player profile before submitting a highlight. Only approved highlights are public.";
+  } else {
+    highlightAccessNote.textContent = "Submit a screenshot or YouTube, TikTok, or Facebook link. An admin reviews it before it appears publicly.";
+  }
+}
+
+function updateHighlightMediaFields() {
+  const isImage = highlightMediaTypeSelect.value === "image";
+  const platform = highlightMediaTypeSelect.value;
+  highlightImageField.hidden = !isImage;
+  highlightImageInput.required = isImage;
+  highlightVideoField.hidden = isImage;
+  highlightVideoUrlInput.required = !isImage;
+  if (!isImage) {
+    highlightVideoUrlLabel.textContent = `${getHighlightPlatformLabel(platform)} video link`;
+    highlightVideoUrlInput.placeholder = platform === "youtube"
+      ? "https://youtu.be/..."
+      : platform === "tiktok"
+        ? "https://www.tiktok.com/@.../video/..."
+        : "https://www.facebook.com/watch/?v=...";
+  }
+}
+
+async function renderHighlightCard(highlight, mode) {
+  const card = document.createElement("article");
+  card.className = "highlight-card";
+
+  const media = document.createElement("div");
+  media.className = "highlight-media";
+  const videoPlatform = getSupportedHighlightPlatform(highlight.video_url);
+  if (highlight.media_type === "image") {
+    const { data, error } = await supabase.storage
+      .from(highlightsBucket)
+      .createSignedUrl(highlight.media_path, 3600);
+    if (error) {
+      media.textContent = "IMAGE UNAVAILABLE";
+    } else {
+      const image = document.createElement("img");
+      image.src = data.signedUrl;
+      image.alt = highlight.title;
+      image.loading = "lazy";
+      media.append(image);
+    }
+  } else if (videoPlatform) {
+    const embedUrl = getHighlightEmbedUrl(highlight.video_url, videoPlatform);
+    if (embedUrl) {
+      const video = document.createElement("iframe");
+      video.src = embedUrl;
+      video.title = `${getHighlightPlatformLabel(videoPlatform)} video: ${highlight.title}`;
+      video.loading = "lazy";
+      video.referrerPolicy = "strict-origin-when-cross-origin";
+      video.allow = "encrypted-media; picture-in-picture; web-share";
+      video.allowFullscreen = true;
+      media.append(video);
+    } else {
+      media.textContent = "VIDEO PREVIEW UNAVAILABLE";
+    }
+  } else {
+    media.textContent = "VIDEO LINK UNAVAILABLE";
+  }
+  card.append(media);
+  if (videoPlatform) {
+    const videoLink = document.createElement("a");
+    videoLink.className = "highlight-source-link";
+    videoLink.href = highlight.video_url;
+    videoLink.target = "_blank";
+    videoLink.rel = "noopener noreferrer";
+    videoLink.textContent = `Open on ${getHighlightPlatformLabel(videoPlatform)} ↗`;
+    card.append(videoLink);
+  }
+  card.append(textElement("p", "community-post-date", formatPostDate(highlight.created_at)));
+  card.append(textElement("h3", "", highlight.title));
+  if (highlight.caption) {
+    card.append(textElement("p", "community-post-body", highlight.caption));
+  }
+  if (mode !== "public") {
+    card.append(textElement("span", "highlight-status-chip", highlight.status));
+  }
+
+  if (mode === "mine") {
+    const actions = document.createElement("div");
+    actions.className = "highlight-card-actions";
+    const removeButton = textElement("button", "secondary-button", "Remove");
+    removeButton.type = "button";
+    removeButton.addEventListener("click", () => {
+      void deleteHighlight(highlight, myHighlightsStatus);
+    });
+    actions.append(removeButton);
+    card.append(actions);
+  } else if (mode === "admin") {
+    const actions = document.createElement("div");
+    actions.className = "highlight-card-actions";
+    for (const [label, status] of [["Approve", "approved"], ["Reject", "rejected"]]) {
+      const button = textElement("button", label === "Reject" ? "secondary-button" : "", label);
+      button.type = "button";
+      button.addEventListener("click", () => {
+        void reviewHighlight(highlight, status);
+      });
+      actions.append(button);
+    }
+    const deleteButton = textElement("button", "secondary-button", "Delete");
+    deleteButton.type = "button";
+    deleteButton.addEventListener("click", () => {
+      void deleteHighlight(highlight, highlightAdminStatus);
+    });
+    actions.append(deleteButton);
+    card.append(actions);
+  }
+
+  return card;
+}
+
+async function renderHighlightList(container, highlights, mode) {
+  const cards = await Promise.all(highlights.map((highlight) => renderHighlightCard(highlight, mode)));
+  container.replaceChildren(...cards);
+}
+
+async function loadHighlights() {
+  highlightsStatus.textContent = "Loading approved highlights…";
+  const { data, error } = await supabase
+    .from("community_highlights")
+    .select("id, title, caption, media_type, media_path, video_url, status, created_at")
+    .eq("status", "approved")
+    .order("created_at", { ascending: false });
+  if (error) {
+    highlightsStatus.textContent = `Could not load highlights: ${highlightsSetupError(error)}`;
+    return;
+  }
+  if (!data.length) {
+    highlightsGrid.replaceChildren();
+    highlightsStatus.textContent = "No approved highlights yet. Be the first to submit one.";
+    return;
+  }
+  await renderHighlightList(highlightsGrid, data, "public");
+  highlightsStatus.textContent = `${data.length} approved highlight${data.length === 1 ? "" : "s"}`;
+}
+
+async function loadMyHighlights() {
+  if (!currentUser) return;
+  myHighlightsStatus.textContent = "Loading your submissions…";
+  const { data, error } = await supabase.rpc("get_my_community_highlights");
+  if (error) {
+    myHighlightsStatus.textContent = `Could not load your submissions: ${highlightsSetupError(error)}`;
+    return;
+  }
+  if (!data.length) {
+    myHighlightsGrid.replaceChildren();
+    myHighlightsStatus.textContent = "You haven’t submitted any highlights yet.";
+    return;
+  }
+  await renderHighlightList(myHighlightsGrid, data, "mine");
+  myHighlightsStatus.textContent = `${data.length} submission${data.length === 1 ? "" : "s"}`;
+}
+
+async function loadPendingHighlights() {
+  if (!isCommunityAdmin) {
+    highlightAdminPanel.hidden = true;
+    highlightAdminList.replaceChildren();
+    return;
+  }
+  highlightAdminPanel.hidden = false;
+  highlightAdminStatus.textContent = "Loading submissions for review…";
+  const { data, error } = await supabase
+    .from("community_highlights")
+    .select("id, title, caption, media_type, media_path, video_url, status, created_at")
+    .eq("status", "pending")
+    .order("created_at", { ascending: true });
+  if (error) {
+    highlightAdminStatus.textContent = `Could not load the review queue: ${highlightsSetupError(error)}`;
+    return;
+  }
+  if (!data.length) {
+    highlightAdminList.replaceChildren();
+    highlightAdminStatus.textContent = "No highlights are waiting for review.";
+    return;
+  }
+  await renderHighlightList(highlightAdminList, data, "admin");
+  highlightAdminStatus.textContent = `${data.length} highlight${data.length === 1 ? "" : "s"} awaiting review`;
+}
+
+async function refreshHighlights() {
+  const tasks = [loadHighlights()];
+  if (currentUser) tasks.push(loadMyHighlights());
+  if (isCommunityAdmin) tasks.push(loadPendingHighlights());
+  await Promise.all(tasks);
+}
+
+async function deleteHighlight(highlight, statusElement) {
+  if (!window.confirm(`Remove "${highlight.title}"? This cannot be undone.`)) return;
+  if (highlight.media_path) {
+    const { error: storageError } = await supabase.storage
+      .from(highlightsBucket)
+      .remove([highlight.media_path]);
+    if (storageError) {
+      statusElement.textContent = `Could not remove highlight media: ${highlightsSetupError(storageError)}`;
+      return;
+    }
+  }
+  const { error } = await supabase
+    .from("community_highlights")
+    .delete()
+    .eq("id", highlight.id);
+  if (error) {
+    statusElement.textContent = `Could not remove highlight: ${highlightsSetupError(error)}`;
+    return;
+  }
+  statusElement.textContent = "Highlight removed.";
+  await refreshHighlights();
+}
+
+async function reviewHighlight(highlight, status) {
+  highlightAdminStatus.textContent = `${status === "approved" ? "Approving" : "Rejecting"} highlight…`;
+  const { data, error } = await supabase
+    .from("community_highlights")
+    .update({ status })
+    .eq("id", highlight.id)
+    .eq("status", "pending")
+    .select("id")
+    .maybeSingle();
+  if (error) {
+    highlightAdminStatus.textContent = `Could not update highlight: ${highlightsSetupError(error)}`;
+    return;
+  }
+  if (!data) {
+    highlightAdminStatus.textContent = "This highlight was already reviewed. Refreshing the queue.";
+    await loadPendingHighlights();
+    return;
+  }
+  highlightAdminStatus.textContent = `Highlight ${status}.`;
+  await refreshHighlights();
 }
 
 function publicAvatarUrl(path) {
@@ -413,6 +835,7 @@ async function loadCommunityAdminAccess() {
   if (!currentUser) {
     isCommunityAdmin = false;
     adminPostPanel.hidden = true;
+    highlightAdminPanel.hidden = true;
     renderCommunityPosts();
     return;
   }
@@ -428,6 +851,7 @@ async function loadCommunityAdminAccess() {
     adminPostStatus.textContent = isCommunityAdmin ? "You can publish and manage community posts." : "";
   }
   renderCommunityPosts();
+  await loadPendingHighlights();
 }
 
 function resetAdminPostForm() {
@@ -492,8 +916,7 @@ function renderPlayerProfile(profile) {
 
   const ranks = document.createElement("div");
   ranks.className = "player-games";
-  ranks.append(textElement("span", "player-chip", `CURRENT · ${profile.current_rank}`));
-  ranks.append(textElement("span", "player-chip", `PREVIOUS · ${profile.previous_rank || "None"}`));
+  ranks.append(textElement("span", "player-chip", `RANK · ${profile.current_rank}`));
   panel.append(ranks);
 
   const games = document.createElement("div");
@@ -578,7 +1001,7 @@ async function loadMyPlayerProfile() {
 async function loadOwnedProfile() {
   const { data, error } = await supabase
     .from("player_profiles")
-    .select("discord_username, games, avatar_path, current_rank, previous_rank")
+    .select("discord_username, games, avatar_path")
     .eq("user_id", currentUser.id)
     .maybeSingle();
 
@@ -588,10 +1011,24 @@ async function loadOwnedProfile() {
   }
 
   profileExists = Boolean(data);
+  discordAccountLinked = false;
+  discordTrackingConfigured = true;
+  if (data) {
+    const { data: trackingData, error: trackingError } = await supabase
+      .from("player_profiles")
+      .select("discord_user_id")
+      .eq("user_id", currentUser.id)
+      .maybeSingle();
+    if (trackingError) {
+      discordTrackingConfigured = false;
+    } else {
+      discordAccountLinked = Boolean(trackingData?.discord_user_id);
+    }
+  }
+  updateDiscordLinkControls(data);
+  updateHighlightSubmitAccess();
   if (data) {
     profileDiscordInput.value = data.discord_username;
-    profileCurrentRank.value = data.current_rank;
-    profilePreviousRank.value = data.previous_rank || "";
     profileAvatarPath = data.avatar_path;
     setAvatarPreview(profileAvatarPath);
     Array.from(profileGamesSelect.options).forEach((option) => {
@@ -601,6 +1038,29 @@ async function loadOwnedProfile() {
     profileForm.reset();
     profileAvatarPath = null;
     setAvatarPreview(null);
+  }
+}
+
+function updateDiscordLinkControls(profile) {
+  if (!discordTrackingConfigured) {
+    discordLinkControls.hidden = true;
+    discordLinkStatus.textContent = "Automatic tracking setup is incomplete. Run supabase/discord_game_tracking.sql in Supabase, then refresh this page.";
+    return;
+  }
+
+  discordLinkControls.hidden = !profileExists;
+  discordLinkCodeInput.hidden = discordAccountLinked;
+  discordLinkButton.hidden = discordAccountLinked;
+  discordUnlinkButton.hidden = !discordAccountLinked;
+
+  if (!profileExists) {
+    discordLinkStatus.textContent = "Save your player profile before linking Discord.";
+  } else if (discordAccountLinked && profile?.games?.includes("ROS ORIGIN")) {
+    discordLinkStatus.textContent = "Discord is linked. ROS Origin time will record while your shared Discord activity shows you playing.";
+  } else if (discordAccountLinked) {
+    discordLinkStatus.textContent = "Discord is linked. Select ROS ORIGIN and save your profile to record automatic game time.";
+  } else {
+    discordLinkStatus.textContent = "After the tracker bot is deployed, run /link in a monitored Discord server and enter its one-time code here. Linking is optional.";
   }
 }
 
@@ -650,6 +1110,19 @@ async function loadActiveSession() {
 
 async function showUser(user) {
   currentUser = user;
+  if (passwordRecoveryMode) {
+    loginForm.hidden = true;
+    sessionPanel.hidden = true;
+    profileForm.hidden = true;
+    profileAccessNote.hidden = true;
+    passwordUpdateForm.hidden = false;
+    document.querySelector("#account-menu").hidden = false;
+    accountTrigger.setAttribute("aria-expanded", "true");
+    accountTrigger.textContent = "RESET PASSWORD";
+    return;
+  }
+
+  passwordUpdateForm.hidden = true;
   loginForm.hidden = Boolean(user);
   createButton.hidden = Boolean(user);
   sessionPanel.hidden = !user;
@@ -664,15 +1137,21 @@ async function showUser(user) {
       loadActiveSession(),
       loadOwnedProfile(),
       loadMyPlayerProfile(),
-      loadCommunityAdminAccess()
+      loadCommunityAdminAccess(),
+      loadMyHighlights()
     ]);
   } else {
     activeSession = null;
     profileExists = false;
+    discordAccountLinked = false;
     isCommunityAdmin = false;
     sessionStatus.textContent = "";
     profileStatus.textContent = "";
     adminPostPanel.hidden = true;
+    highlightAdminPanel.hidden = true;
+    updateHighlightSubmitAccess();
+    myHighlightsGrid.replaceChildren();
+    myHighlightsStatus.textContent = "";
     renderCommunityPosts();
     myPlayerProfile.replaceChildren(
       textElement("p", "eyebrow", "YOUR STATS"),
@@ -688,11 +1167,9 @@ profileForm.addEventListener("submit", async (event) => {
 
   const discordUsername = profileDiscordInput.value.trim();
   const games = Array.from(profileGamesSelect.selectedOptions, (option) => option.value);
-  const currentRank = profileCurrentRank.value;
-  const previousRank = profilePreviousRank.value || null;
   const avatarFile = pendingAvatarFile;
-  if (!discordUsername || !games.length || !currentRank) {
-    profileStatus.textContent = "Enter your Discord username, choose your current rank, and select at least one game.";
+  if (!discordUsername || !games.length) {
+    profileStatus.textContent = "Enter your Discord username and select at least one game.";
     return;
   }
 
@@ -715,8 +1192,6 @@ profileForm.addEventListener("submit", async (event) => {
   const profile = {
     discord_username: discordUsername,
     games,
-    current_rank: currentRank,
-    previous_rank: previousRank,
     avatar_path: avatarPath
   };
   const result = profileExists
@@ -730,14 +1205,161 @@ profileForm.addEventListener("submit", async (event) => {
 
   profileExists = true;
   profileAvatarPath = avatarPath;
+  updateDiscordLinkControls({ games });
   pendingAvatarFile = null;
   profileAvatarInput.value = "";
   if (avatarPreviewUrl) URL.revokeObjectURL(avatarPreviewUrl);
   avatarPreviewUrl = null;
   setAvatarPreview(profileAvatarPath);
   profileStatus.textContent = "Profile saved.";
-  await Promise.all([loadLeaderboard(), loadMyPlayerProfile()]);
+  await Promise.all([loadOwnedProfile(), loadLeaderboard(), loadMyPlayerProfile()]);
   profileSaveButton.disabled = false;
+});
+
+discordLinkButton.addEventListener("click", async () => {
+  if (!currentUser || !profileExists) {
+    discordLinkStatus.textContent = "Save your player profile before linking Discord.";
+    return;
+  }
+
+  const code = discordLinkCodeInput.value.trim();
+  if (!/^[0-9a-f]{48}$/i.test(code)) {
+    discordLinkStatus.textContent = "Enter the 48-character one-time code from the bot's /link command.";
+    return;
+  }
+
+  discordLinkButton.disabled = true;
+  discordLinkStatus.textContent = "Linking Discord…";
+  try {
+    const { error } = await supabase.rpc("link_my_discord_account", { p_code: code.toLowerCase() });
+    if (error) {
+      discordLinkStatus.textContent = `Could not link Discord: ${discordTrackingSetupError(error)}`;
+      return;
+    }
+
+    discordLinkCodeInput.value = "";
+    discordAccountLinked = true;
+    updateDiscordLinkControls({ games: Array.from(profileGamesSelect.selectedOptions, (option) => option.value) });
+    discordLinkStatus.textContent += " Previously recorded time is kept if you unlink later.";
+    await Promise.all([loadLeaderboard(), loadMyPlayerProfile()]);
+  } catch (error) {
+    discordLinkStatus.textContent = `Could not link Discord: ${discordTrackingSetupError(error)}`;
+  } finally {
+    discordLinkButton.disabled = false;
+  }
+});
+
+discordLinkCodeInput.addEventListener("keydown", (event) => {
+  if (event.key === "Enter") {
+    event.preventDefault();
+    discordLinkButton.click();
+  }
+});
+
+discordUnlinkButton.addEventListener("click", async () => {
+  if (!currentUser || !discordAccountLinked) return;
+  if (!window.confirm("Unlink Discord? This stops future automatic tracking; recorded time stays on your profile.")) return;
+
+  discordUnlinkButton.disabled = true;
+  discordLinkStatus.textContent = "Unlinking Discord…";
+  try {
+    const { error } = await supabase.rpc("unlink_my_discord_account");
+    if (error) {
+      discordLinkStatus.textContent = `Could not unlink Discord: ${discordTrackingSetupError(error)}`;
+      return;
+    }
+
+    discordAccountLinked = false;
+    updateDiscordLinkControls({ games: Array.from(profileGamesSelect.selectedOptions, (option) => option.value) });
+    await Promise.all([loadLeaderboard(), loadMyPlayerProfile()]);
+  } catch (error) {
+    discordLinkStatus.textContent = `Could not unlink Discord: ${discordTrackingSetupError(error)}`;
+  } finally {
+    discordUnlinkButton.disabled = false;
+  }
+});
+
+highlightMediaTypeSelect.addEventListener("change", updateHighlightMediaFields);
+updateHighlightMediaFields();
+
+highlightSubmitForm.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  if (!currentUser || !profileExists) {
+    highlightSubmitStatus.textContent = "Log in and save a player profile before submitting.";
+    return;
+  }
+
+  const title = highlightTitleInput.value.trim();
+  const caption = highlightCaptionInput.value.trim();
+  const mediaType = highlightMediaTypeSelect.value;
+  const imageFile = highlightImageInput.files?.[0] ?? null;
+  const videoUrl = highlightVideoUrlInput.value.trim();
+
+  if (!title) {
+    highlightSubmitStatus.textContent = "Enter a title for your highlight.";
+    return;
+  }
+  if (mediaType === "image" && !imageFile) {
+    highlightSubmitStatus.textContent = "Choose a screenshot to upload.";
+    return;
+  }
+  if (mediaType === "image" && imageFile && !allowedHighlightImageTypes.has(imageFile.type)) {
+    highlightSubmitStatus.textContent = "Choose a JPG, PNG, or WebP screenshot.";
+    return;
+  }
+  if (mediaType === "image" && imageFile && imageFile.size > 5 * 1024 * 1024) {
+    highlightSubmitStatus.textContent = "Screenshot files must be 5 MB or smaller.";
+    return;
+  }
+  if (mediaType !== "image" && getSupportedHighlightPlatform(videoUrl) !== mediaType) {
+    highlightSubmitStatus.textContent = `Use a supported HTTPS ${getHighlightPlatformLabel(mediaType)} video link.`;
+    return;
+  }
+
+  highlightSubmitButton.disabled = true;
+  highlightSubmitStatus.textContent = "Submitting highlight for review…";
+  let mediaPath = null;
+  try {
+    if (mediaType === "image" && imageFile) {
+      const extension = imageFile.type === "image/png" ? "png" : imageFile.type === "image/webp" ? "webp" : "jpg";
+      mediaPath = `${currentUser.id}/${crypto.randomUUID()}.${extension}`;
+      const { error: uploadError } = await supabase.storage
+        .from(highlightsBucket)
+        .upload(mediaPath, imageFile, { contentType: imageFile.type, upsert: false });
+      if (uploadError) {
+        highlightSubmitStatus.textContent = `Could not upload screenshot: ${highlightsSetupError(uploadError)}`;
+        return;
+      }
+    }
+
+    const { error } = await supabase.from("community_highlights").insert({
+      title,
+      caption,
+      media_type: mediaType === "image" ? "image" : "video",
+      media_path: mediaPath,
+      video_url: mediaType !== "image" ? videoUrl : null
+    });
+    if (error) {
+      let cleanupMessage = "";
+      if (mediaPath) {
+        const { error: cleanupError } = await supabase.storage
+          .from(highlightsBucket)
+          .remove([mediaPath]);
+        if (cleanupError) cleanupMessage = ` Uploaded file cleanup also failed: ${highlightsSetupError(cleanupError)}`;
+      }
+      highlightSubmitStatus.textContent = `Could not submit highlight: ${highlightsSetupError(error)}.${cleanupMessage}`;
+      return;
+    }
+
+    highlightSubmitForm.reset();
+    updateHighlightMediaFields();
+    highlightSubmitStatus.textContent = "Submitted. An admin must approve it before it appears publicly.";
+    await Promise.all([loadMyHighlights(), loadPendingHighlights()]);
+  } catch (error) {
+    highlightSubmitStatus.textContent = `Could not submit highlight: ${highlightsSetupError(error)}`;
+  } finally {
+    highlightSubmitButton.disabled = false;
+  }
 });
 
 adminPostCategory.addEventListener("change", () => {
@@ -880,10 +1502,95 @@ logoutButton.addEventListener("click", async () => {
   accountNote.textContent = "Logged out.";
 });
 
+forgotPasswordButton.addEventListener("click", async () => {
+  const email = emailInput.value.trim();
+  if (!email) {
+    accountNote.textContent = "Enter your account email first.";
+    emailInput.focus();
+    return;
+  }
+  const hostname = window.location.hostname.toLowerCase();
+  const isLocalPreview = hostname === "localhost" || hostname === "127.0.0.1"
+    || hostname === "[::1]" || hostname.endsWith(".localhost");
+  if (window.location.protocol !== "https:" || isLocalPreview) {
+    accountNote.textContent = "Open the published HTTPS website to request a reset; local previews cannot receive recovery links.";
+    return;
+  }
+
+  forgotPasswordButton.disabled = true;
+  accountNote.textContent = "Sending password reset email…";
+  const redirectUrl = new URL(window.location.href);
+  redirectUrl.search = "";
+  redirectUrl.searchParams.set("auth", "recover");
+  redirectUrl.hash = "";
+  try {
+    const { error } = await supabase.auth.resetPasswordForEmail(email, {
+      redirectTo: redirectUrl.href
+    });
+    accountNote.textContent = error
+      ? `Could not send reset email: ${error.message}`
+      : "If an account exists for that email, a password reset link has been sent.";
+  } catch (error) {
+    accountNote.textContent = `Could not send reset email: ${error.message || "An unexpected error occurred."}`;
+  } finally {
+    forgotPasswordButton.disabled = false;
+  }
+});
+
+passwordUpdateForm.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const newPassword = newPasswordInput.value;
+  if (newPassword !== confirmPasswordInput.value) {
+    accountNote.textContent = "The passwords do not match.";
+    confirmPasswordInput.focus();
+    return;
+  }
+
+  const submitButton = passwordUpdateForm.querySelector('button[type="submit"]');
+  submitButton.disabled = true;
+  accountNote.textContent = "Updating password…";
+  try {
+    const { data, error } = await supabase.auth.updateUser({ password: newPassword });
+    if (error) {
+      accountNote.textContent = `Could not update password: ${error.message}`;
+      return;
+    }
+
+    passwordRecoveryMode = false;
+    passwordUpdateForm.reset();
+    const cleanUrl = new URL(window.location.href);
+    cleanUrl.search = "";
+    cleanUrl.hash = "";
+    window.history.replaceState({}, "", cleanUrl);
+    await showUser(data.user);
+    accountNote.textContent = "Password updated successfully.";
+  } catch (error) {
+    accountNote.textContent = `Could not update password: ${error.message || "An unexpected error occurred."}`;
+  } finally {
+    submitButton.disabled = false;
+  }
+});
+
+supabase.auth.onAuthStateChange((event) => {
+  if (event === "PASSWORD_RECOVERY") {
+    passwordRecoveryMode = true;
+    void showUser(null);
+    accountNote.textContent = "Choose a new password for your account.";
+    newPasswordInput.focus();
+  }
+});
+
 const { data, error } = await supabase.auth.getSession();
-await Promise.all([loadLeaderboard(), loadCommunityPosts()]);
+await Promise.all([loadLeaderboard(), loadCommunityPosts(), loadHighlights()]);
 if (error) {
   accountNote.textContent = error.message;
+} else if (new URLSearchParams(window.location.search).get("auth") === "recover" && data.session) {
+  passwordRecoveryMode = true;
+  await showUser(data.session.user);
+  accountNote.textContent = "Choose a new password for your account.";
+  newPasswordInput.focus();
+} else if (new URLSearchParams(window.location.search).get("auth") === "recover") {
+  accountNote.textContent = "This password reset link is invalid or expired. Request a new one.";
 } else {
   await showUser(data.session?.user ?? null);
 }
