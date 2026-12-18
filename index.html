@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AEGIS SPARTAN — Design Preview</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AEGIS SPARTAN — Player Profiles &amp; Rankings</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#090a0b;--panel:#111314;--gold:#ed3438;--ink:#f2f0eb;--muted:#a8a69e;--line:#ffffff20}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 'DM Sans',Arial,sans-serif}.wrap{width:min(1120px,88%);margin:auto}a{color:inherit;text-decoration:none}.top{height:74px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:absolute;inset:0 0 auto;z-index:2;background:#090a0bb3}.brand{display:flex;align-items:center;gap:10px;font:800 24px 'Barlow Condensed',sans-serif;letter-spacing:.13em;color:var(--gold)}.brand img{width:46px;height:46px;object-fit:contain;border-radius:50%}nav{display:flex;gap:28px;font-size:10px;font-weight:700;letter-spacing:.13em;align-items:center}nav a:hover{color:var(--gold)}.account-trigger{border:1px solid var(--gold);border-radius:0;background:transparent;color:var(--gold);padding:9px 12px;font-size:10px;font-weight:800;letter-spacing:.12em;cursor:pointer}.account-menu{position:fixed;top:84px;right:6%;z-index:6;width:min(300px,88vw);padding:18px;background:#0d0f10f5;border:1px solid #ed343866;box-shadow:0 16px 44px #000b}.account-menu[hidden]{display:none}.account-menu h3{font:800 24px 'Barlow Condensed',sans-serif;margin:0 0 12px}.account-menu label{display:block;margin:9px 0 4px;font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.account-menu input{width:100%;padding:10px;border:1px solid var(--line);border-radius:0;background:#17191a;color:var(--ink)}.account-menu input:focus{outline:1px solid var(--gold)}.account-menu .account-actions{display:flex;gap:8px;margin-top:12px}.account-menu .account-actions button{flex:1;border:0;padding:10px;font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}.account-login{background:var(--gold);color:#090a0b}.account-create{background:#17191a;color:var(--gold);border:1px solid #ed343866!important}.account-note{min-height:18px;margin:8px 0 0;color:var(--muted);font-size:10px}.hero{min-height:690px;display:flex;align-items:center;padding:120px 6% 80px;background-color:#090a0b;background-image:linear-gradient(90deg,#090a0bf5 0%,#090a0bdc 42%,#090a0b45 100%),linear-gradient(0deg,#090a0b 0%,transparent 35%),radial-gradient(ellipse at 82% 55%,#bf172955,transparent 58%),url("aegis-spartan-logo.png");background-repeat:no-repeat,no-repeat,no-repeat,no-repeat;background-position:center,center,center,right center;background-size:cover,cover,cover,auto 100%}.hero-copy{max-width:650px;position:relative;z-index:1}.eyebrow{font-size:10px;font-weight:700;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}.hero h1{font:900 clamp(76px,12vw,142px)/.79 'Barlow Condensed',Impact,sans-serif;letter-spacing:-.02em;margin:28px 0}.hero h1 span{color:var(--gold)}.hero p:not(.eyebrow){max-width:450px;color:#d0cec8;font-size:17px}.actions{display:flex;gap:12px;margin-top:30px}.btn{display:inline-flex;padding:13px 20px;align-items:center;justify-content:center;background:var(--gold);color:#101112;font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.btn.ghost{color:var(--gold);background:#10111277;border:1px solid #ed343888}.stats{display:flex;gap:34px;margin-top:52px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.1em}.stats b{font:700 26px 'Barlow Condensed',sans-serif;color:var(--ink);display:block}.section{padding:82px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}h2{font:800 clamp(48px,7vw,78px)/.88 'Barlow Condensed',sans-serif;margin:12px 0 20px}h2 span{color:var(--gold)}.intro{max-width:500px;color:var(--muted)}.band{background:var(--panel)}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:34px}.card{min-height:180px;padding:23px;background:linear-gradient(145deg,#191c1d,#101112);border:1px solid var(--line);position:relative;overflow:hidden}.card:after{content:'';position:absolute;width:110px;height:110px;border:1px solid #ed343827;border-radius:50%;right:-25px;bottom:-45px}.num{color:var(--gold);font:700 12px 'Barlow Condensed',sans-serif;letter-spacing:.15em}.card h3{margin:30px 0 4px;font:800 32px 'Barlow Condensed',sans-serif}.card p{margin:0;color:var(--muted);font-size:12px}.discord-link{display:inline-block;margin-top:18px;color:var(--gold);font-size:9px;font-weight:700;letter-spacing:.1em}.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 22px;margin-top:35px}.rule{border-top:1px solid var(--gold);padding-top:15px;color:var(--muted);font-size:13px}.rule b{display:block;color:var(--ink);font:700 20px 'Barlow Condensed',sans-serif;margin-bottom:8px}.join{background:linear-gradient(90deg,#111314,#171714);padding:56px;display:flex;justify-content:space-between;align-items:center;border:1px solid #ed34384d}.join h2{font-size:52px;margin:0}.join p{color:var(--muted);margin:8px 0 0}footer{padding:28px 6%;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:var(--muted);font-size:10px;letter-spacing:.1em}
@@ -9,10 +9,13 @@
 .music-player{position:fixed;right:22px;bottom:22px;z-index:5;display:flex;align-items:center;gap:12px;padding:11px 14px;background:#0b0c0ded;border:1px solid #ed343866;box-shadow:0 12px 38px #0009;backdrop-filter:blur(12px)}.music-player button{width:38px;height:38px;border:0;border-radius:50%;background:var(--gold);color:#090a0b;font-size:15px;font-weight:800;cursor:pointer}.music-meta{display:flex;flex-direction:column;gap:2px}.music-meta strong{font:700 12px 'Barlow Condensed',sans-serif;letter-spacing:.13em}.music-meta small{color:var(--muted);font-size:8px;letter-spacing:.1em}.music-player label{color:var(--muted);font-size:8px;letter-spacing:.1em}.music-player input{width:74px;accent-color:var(--gold)}@media(max-width:700px){.music-player{left:12px;right:12px;bottom:12px;gap:9px}.music-meta{flex:1;min-width:0}.music-meta small{white-space:nowrap}.music-player input{width:62px}}
 .lyrics{position:absolute;right:0;bottom:calc(100% + 10px);width:min(360px,88vw);padding:11px 14px;background:#0b0c0df5;border:1px solid #ed343866;box-shadow:0 12px 38px #0009}.lyrics summary{cursor:pointer;color:var(--gold);font-size:9px;font-weight:800;letter-spacing:.13em;list-style:none}.lyrics summary::-webkit-details-marker{display:none}.lyrics-copy{max-height:290px;overflow:auto;margin-top:8px;color:var(--ink);font-size:11px;line-height:1.55}.lyrics-copy p{margin:0 0 10px}.lyrics-copy strong{display:block;color:var(--gold);margin:7px 0 3px;letter-spacing:.08em}
 .hero{position:relative;isolation:isolate;overflow:hidden;background:#090a0b url("aegis-spartan-logo.png") center/cover no-repeat}.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}.hero:after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(9,10,11,.88) 0%,rgba(9,10,11,.64) 48%,rgba(9,10,11,.24) 100%),linear-gradient(0deg,#090a0b 0%,transparent 34%),radial-gradient(ellipse at 82% 55%,rgba(191,23,41,.24),transparent 58%)}.hero-copy{z-index:1}.hero-motion-toggle{position:absolute;right:6%;bottom:18px;z-index:1;padding:8px 11px;border:1px solid #ed3438aa;background:#090a0bbd;color:var(--ink);font-size:9px;font-weight:800;letter-spacing:.1em;cursor:pointer}.hero-motion-toggle:focus-visible{outline:2px solid var(--gold);outline-offset:3px}@media(max-width:700px){.hero:after{background:linear-gradient(90deg,rgba(9,10,11,.77),rgba(9,10,11,.32)),linear-gradient(0deg,#090a0b 0%,transparent 45%)}}@media(prefers-reduced-motion:reduce){.hero-video{display:none}}
+.player-section{scroll-margin-top:30px}.player-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:30px 0}.player-panel{padding:26px;background:linear-gradient(145deg,#191c1d,#101112);border:1px solid var(--line)}#my-player-profile>.player-panel{padding:0;border:0;background:transparent}.player-panel h3{margin:8px 0 12px;font:800 30px 'Barlow Condensed',sans-serif}.player-panel p{color:var(--muted)}.player-panel label{display:block;margin:15px 0 6px;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.player-panel input,.player-panel select{width:100%;padding:11px;border:1px solid var(--line);border-radius:0;background:#17191a;color:var(--ink);font:inherit}.player-panel select[multiple]{min-height:105px}.player-panel input:focus,.player-panel select:focus{outline:1px solid var(--gold)}.player-panel .hint{margin:7px 0;font-size:11px}.player-panel button{margin-top:16px;border:0;padding:13px 20px;background:var(--gold);color:#101112;font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;cursor:pointer}.player-panel button:disabled{opacity:.55;cursor:wait}.profile-status,.leaderboard-status{min-height:20px;margin:12px 0 0;color:var(--muted);font-size:12px}.player-profile-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.player-profile-head h3{margin:5px 0}.player-position{color:var(--gold);font:800 24px 'Barlow Condensed',sans-serif;white-space:nowrap}.player-games,.achievement-list{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0}.player-chip,.achievement-chip{padding:5px 9px;border:1px solid #ed34384d;color:var(--ink);font-size:10px;letter-spacing:.04em}.player-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}.player-stats div{padding:10px;background:#090a0b80}.player-stats dt{color:var(--muted);font-size:9px;letter-spacing:.08em;text-transform:uppercase}.player-stats dd{margin:3px 0 0;font:700 19px 'Barlow Condensed',sans-serif}.leaderboard{margin-top:36px}.leaderboard-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0 0;padding:0;list-style:none}.leaderboard-list li{min-width:0}.leaderboard-list .player-panel{height:100%;padding:18px}.leaderboard-list .player-profile-head h3{font-size:25px;overflow-wrap:anywhere}.leaderboard-list .player-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.leaderboard-list .player-stats div:last-child{grid-column:1/-1}@media(max-width:700px){.player-layout,.leaderboard-list{grid-template-columns:1fr}.player-panel{padding:20px}.player-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.profile-avatar{width:64px;height:64px;flex:0 0 64px;border:2px solid #ed343866;border-radius:50%;object-fit:cover;background:#090a0b}.player-identity{display:flex;align-items:center;gap:12px;min-width:0}.player-identity h3{overflow-wrap:anywhere}.profile-editor-avatar{display:flex;align-items:center;gap:14px;margin:14px 0}.profile-editor-avatar .profile-avatar{width:88px;height:88px;flex-basis:88px}.profile-avatar[hidden]{display:none}
+.community-posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:24px}.community-post{padding:24px;background:linear-gradient(145deg,#191c1d,#101112);border:1px solid var(--line)}.community-post h3{margin:8px 0;font:800 30px 'Barlow Condensed',sans-serif;overflow-wrap:anywhere}.community-post-body{white-space:pre-wrap;color:var(--muted)}.community-post-date{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.08em}.community-post-actions{display:flex;gap:8px;margin-top:18px}.community-post-actions button,.admin-post-form button{border:0;padding:10px 14px;background:var(--gold);color:#101112;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}.community-post-actions .delete-post{background:#17191a;color:var(--gold);border:1px solid #ed343866}.admin-post-panel{max-width:760px;margin-top:42px;padding:26px;background:#0b0c0d;border:1px solid #ed343866}.admin-post-panel[hidden]{display:none}.admin-post-form label{display:block;margin:15px 0 6px;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.admin-post-form input,.admin-post-form select,.admin-post-form textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:0;background:#17191a;color:var(--ink);font:inherit}.admin-post-form textarea{min-height:145px;resize:vertical}.admin-post-form input:focus,.admin-post-form select:focus,.admin-post-form textarea:focus{outline:1px solid var(--gold)}.admin-post-form .admin-form-actions{display:flex;gap:10px;flex-wrap:wrap}.admin-post-form .secondary-button{background:#17191a;color:var(--gold);border:1px solid #ed343866}.community-status{min-height:20px;margin-top:12px;color:var(--muted);font-size:12px}
 </style>
 </head>
 <body>
-<header class="top"><a class="brand" href="#"><img src="aegis-spartan-logo.png" alt=""><span>AEGIS SPARTAN</span></a><nav><a href="#unit">THE UNIT</a><a href="#roster">ROSTER</a><a href="#standard">THE STANDARD</a><button class="account-trigger" id="account-trigger" type="button" aria-controls="account-menu" aria-expanded="false">LOG IN ↗</button></nav></header>
+<header class="top"><a class="brand" href="#"><img src="aegis-spartan-logo.png" alt=""><span>AEGIS SPARTAN</span></a><nav><a href="#unit">THE UNIT</a><a href="#roster">ROSTER</a><a href="#players">PLAYERS</a><a href="#announcements">UPDATES</a><a href="#standard">THE STANDARD</a><button class="account-trigger" id="account-trigger" type="button" aria-controls="account-menu" aria-expanded="false">LOG IN ↗</button></nav></header>
 <aside class="account-menu" id="account-menu" aria-label="Player login" hidden>
   <h3>PLAYER <span style="color:var(--gold)">LOGIN</span></h3>
   <form id="header-login-form">
@@ -35,7 +38,7 @@
   <button class="hero-motion-toggle" id="hero-motion-toggle" type="button" aria-pressed="false">PAUSE BACKGROUND VIDEO</button>
   <div class="hero-copy">
     <p class="eyebrow">AEGIS SPARTAN GAMING COMMUNITY · EST. 2026</p>
-    <h1>BUILT FOR<br>THE <span>OBJECTIVE.</span></h1>
+    <h1>UNITY OVER<br><span>RESILIENCE</span></h1>
     <p>Good games. Better teammates. Find your squad and stay for the people.</p>
     <div class="actions"><a class="btn" href="https://discord.gg/FSaa4aRqG" target="_blank" rel="noopener noreferrer">Join the unit ↗</a><a class="btn ghost" href="#roster">Meet the clan leaders</a></div>
     <div class="stats"><div><b>26</b>Clan members</div><div><b>20</b>Active players</div><div><b>10+ HRS</b>Playing time</div></div>
@@ -50,6 +53,72 @@
 <article class="card"><span class="num">CO-FOUNDER</span><h3>GIZMO</h3><p>Co-Founder</p><a class="discord-link" href="https://discord.com/users/1178369500299673631" target="_blank" rel="noopener noreferrer">DISCORD PROFILE ↗</a></article>
 </div></div></section>
 <section class="section wrap" id="standard"><p class="eyebrow">03 / AEGIS SPARTAN CODE</p><h2>CLAN <span>RULES.</span></h2><p class="intro">Play aggressively in-game. Respect people always. Every Spartan represents the whole clan.</p><div class="rules"><div class="rule"><b>01 / RESPECT THE SQUAD</b>No harassment, hate speech, discrimination, or personal attacks. Treat clanmates and opponents with respect.</div><div class="rule"><b>02 / KEEP COMMS CLEAR</b>Use callouts that help the team. No slurs, spam, intentional mic disruption, or talking over key calls.</div><div class="rule"><b>03 / PLAY FAIR</b>No cheats, exploits, teaming, or other behavior that ruins fair play. Earn the win together.</div><div class="rule"><b>04 / BACK YOUR TEAM</b>Work with your squad, follow the agreed plan, and support clanmates. Aggressive play means decisive teamwork—not abandoning the team.</div><div class="rule"><b>05 / RESPECT LEADERSHIP</b>Listen to the shot-caller during matches. Raise disagreements calmly outside the round; leadership should hear members out.</div><div class="rule"><b>06 / PROTECT PRIVACY</b>Don’t share personal details, private messages, or screenshots without permission. Keep clan matters respectful and confidential.</div></div></section>
+<section class="section band player-section" id="players"><div class="wrap"><p class="eyebrow">04 / PLAYER PROFILES</p><h2>THE <span>RANKINGS.</span></h2><p class="intro">Build your Spartan profile, track time played, earn achievements, and see where you stand in the unit.</p>
+  <div class="player-layout">
+    <article class="player-panel">
+      <p class="eyebrow">YOUR PROFILE</p><h3>Edit your player profile</h3>
+      <p id="profile-access-note">Log in to create and update your profile. Player profiles and rankings are public.</p>
+      <form id="profile-form" hidden>
+        <label for="profile-avatar-file">Profile picture</label>
+        <div class="profile-editor-avatar">
+          <img class="profile-avatar" id="profile-avatar-preview" alt="Profile picture preview" hidden>
+          <p class="hint">Choose a square image, up to 5 MB.</p>
+        </div>
+        <input id="profile-avatar-file" name="avatar" type="file" accept="image/png,image/jpeg,image/webp">
+        <label for="profile-discord">Discord username</label>
+        <input id="profile-discord" name="discord_username" type="text" maxlength="32" autocomplete="off" required>
+        <label for="profile-current-rank">Current rank</label>
+        <select id="profile-current-rank" name="current_rank" required>
+          <option value="">Choose your current rank</option>
+          <option>Bronze</option><option>Silver</option><option>Gold</option>
+          <option>Platinum</option><option>Diamond</option><option>Grandmaster</option>
+        </select>
+        <label for="profile-previous-rank">Previous rank</label>
+        <select id="profile-previous-rank" name="previous_rank">
+          <option value="">No previous rank</option>
+          <option>Bronze</option><option>Silver</option><option>Gold</option>
+          <option>Platinum</option><option>Diamond</option><option>Grandmaster</option>
+        </select>
+        <p class="hint">Rank history is self-reported. Leave previous rank blank if this is your first rank.</p>
+        <label for="profile-games">Games you play</label>
+        <select id="profile-games" name="games" multiple size="3" required>
+          <option value="ROS ORIGIN">ROS ORIGIN</option>
+          <option value="ROS REBORN">ROS REBORN</option>
+          <option value="ROS INFINITY">ROS INFINITY</option>
+        </select>
+        <p class="hint">Select every game you play.</p>
+        <button id="profile-save" type="submit">Save profile</button>
+      </form>
+      <p class="profile-status" id="profile-status" role="status" aria-live="polite"></p>
+    </article>
+    <article class="player-panel" id="my-player-profile" aria-live="polite"><p class="eyebrow">YOUR STATS</p><h3>Sign in to view your player profile.</h3></article>
+  </div>
+  <div class="leaderboard"><p class="eyebrow">COMMUNITY STANDINGS</p><h2>SPARTAN <span>LEADERBOARD.</span></h2><p class="intro">Points are earned from recorded play time; rank history is selected by each player. Ranks: Bronze, Silver, Gold, Platinum, Diamond, Grandmaster.</p><p class="leaderboard-status" id="leaderboard-status" role="status" aria-live="polite">Loading player rankings…</p><ol class="leaderboard-list" id="leaderboard-list"></ol></div>
+</div></section>
+<section class="section wrap player-section" id="announcements"><p class="eyebrow">05 / COMMUNITY BOARD</p><h2>EVENTS &amp; <span>UPDATES.</span></h2><p class="intro">Upcoming events, tournaments, and announcements from AEGIS SPARTAN.</p><p class="community-status" id="community-post-status" role="status" aria-live="polite">Loading community updates…</p><div class="community-posts" id="community-posts"></div>
+  <article class="admin-post-panel" id="admin-post-panel" hidden>
+    <p class="eyebrow">ADMIN ACCESS</p><h3 id="admin-post-heading">Publish a community update</h3>
+    <form class="admin-post-form" id="admin-post-form">
+      <label for="community-post-category">Post type</label>
+      <select id="community-post-category" required>
+        <option value="announcement">Announcement</option>
+        <option value="event">Upcoming event</option>
+        <option value="tournament">Tournament</option>
+      </select>
+      <label for="community-post-title">Title</label>
+      <input id="community-post-title" type="text" maxlength="120" required>
+      <label for="community-post-date">Date and time <span class="hint">(required for events and tournaments)</span></label>
+      <input id="community-post-date" type="datetime-local">
+      <label for="community-post-body">Details</label>
+      <textarea id="community-post-body" maxlength="5000" required></textarea>
+      <div class="admin-form-actions">
+        <button id="admin-post-submit" type="submit">Publish update</button>
+        <button class="secondary-button" id="admin-post-cancel" type="button" hidden>Cancel edit</button>
+      </div>
+    </form>
+    <p class="community-status" id="admin-post-status" role="status" aria-live="polite"></p>
+  </article>
+</section>
 <section class="section band" id="join"><div class="wrap"><div class="join"><div><p class="eyebrow">04 / Player access</p><h2>READY TO <span>SQUAD UP?</span></h2><p>Create your player account and find your people.</p></div><a class="btn" href="https://discord.gg/FSaa4aRqG" target="_blank" rel="noopener noreferrer">Join AEGIS SPARTAN ↗</a></div></div></section></main>
 <footer><span>© 2026 AEGIS SPARTAN</span><span>PLAY WITH RESPECT.</span></footer>
 <div class="music-player" aria-label="AEGIS SPARTAN original theme player"><button id="theme-toggle" type="button" aria-pressed="false" aria-label="Play AEGIS SPARTAN anthem"><span id="theme-icon">▶</span></button><div class="music-meta"><strong>AEGIS SPARTAN PHONK</strong><small id="theme-status" aria-live="polite">PHONK · RAP-STYLE VOCALS · FULL SONG</small></div><label for="theme-volume">VOL</label><input id="theme-volume" type="range" min="0" max="1" step="0.05" value="0.55" aria-label="Theme volume"><details class="lyrics"><summary>LYRICS</summary><div class="lyrics-copy">
@@ -173,10 +242,36 @@ const passwordInput = document.querySelector("#header-password");
 const createButton = document.querySelector("#header-create");
 const accountNote = document.querySelector("#header-account-note");
 const accountTrigger = document.querySelector("#account-trigger");
+const profileForm = document.querySelector("#profile-form");
+const profileAccessNote = document.querySelector("#profile-access-note");
+const profileAvatarInput = document.querySelector("#profile-avatar-file");
+const profileAvatarPreview = document.querySelector("#profile-avatar-preview");
+const profileDiscordInput = document.querySelector("#profile-discord");
+const profileCurrentRank = document.querySelector("#profile-current-rank");
+const profilePreviousRank = document.querySelector("#profile-previous-rank");
+const profileGamesSelect = document.querySelector("#profile-games");
+const profileSaveButton = document.querySelector("#profile-save");
+const profileStatus = document.querySelector("#profile-status");
+const myPlayerProfile = document.querySelector("#my-player-profile");
+const leaderboardList = document.querySelector("#leaderboard-list");
+const leaderboardStatus = document.querySelector("#leaderboard-status");
+const communityPostList = document.querySelector("#community-posts");
+const communityPostStatus = document.querySelector("#community-post-status");
+const adminPostPanel = document.querySelector("#admin-post-panel");
+const adminPostForm = document.querySelector("#admin-post-form");
+const adminPostHeading = document.querySelector("#admin-post-heading");
+const adminPostCategory = document.querySelector("#community-post-category");
+const adminPostTitle = document.querySelector("#community-post-title");
+const adminPostDate = document.querySelector("#community-post-date");
+const adminPostBody = document.querySelector("#community-post-body");
+const adminPostSubmit = document.querySelector("#admin-post-submit");
+const adminPostCancel = document.querySelector("#admin-post-cancel");
+const adminPostStatus = document.querySelector("#admin-post-status");
 
 const sessionPanel = document.createElement("div");
 sessionPanel.hidden = true;
 sessionPanel.innerHTML = `
+  <p class="account-note">Session time is self-reported. Start when you begin playing and end when you finish.</p>
   <p class="account-note" id="session-status" aria-live="polite"></p>
   <div class="account-actions">
     <button class="account-login" id="session-start" type="button">Start session</button>
@@ -195,6 +290,161 @@ const logoutButton = sessionPanel.querySelector("#session-logout");
 
 let currentUser = null;
 let activeSession = null;
+let profileExists = false;
+let profileAvatarPath = null;
+let pendingAvatarFile = null;
+let avatarPreviewUrl = null;
+let isCommunityAdmin = false;
+let editingCommunityPostId = null;
+let communityPosts = [];
+
+const avatarBucket = "player-avatars";
+const allowedAvatarTypes = new Set(["image/jpeg", "image/png", "image/webp"]);
+
+function profileSetupError(error) {
+  const message = error?.message || "";
+  if (error?.code === "PGRST202" || error?.code === "PGRST205" || /schema cache|does not exist|bucket not found/i.test(message)) {
+    return "Player profile setup is missing in Supabase. Run supabase/player_profiles.sql in the SQL Editor, then refresh this page.";
+  }
+  return message || "An unexpected database error occurred.";
+}
+
+function communitySetupError(error) {
+  const message = error?.message || "";
+  if (error?.code === "PGRST202" || error?.code === "PGRST205" || /schema cache|does not exist/i.test(message)) {
+    return "Community posts are not set up in Supabase yet. Run supabase/community_announcements.sql after replacing the admin email placeholder.";
+  }
+  return message || "An unexpected database error occurred.";
+}
+
+function publicAvatarUrl(path) {
+  if (!path) return null;
+  return supabase.storage.from(avatarBucket).getPublicUrl(path).data.publicUrl;
+}
+
+function formatPostDate(value) {
+  if (!value) return "";
+  return new Date(value).toLocaleString(undefined, {
+    dateStyle: "medium",
+    timeStyle: "short"
+  });
+}
+
+function dateInputValue(value) {
+  if (!value) return "";
+  const date = new Date(value);
+  date.setMinutes(date.getMinutes() - date.getTimezoneOffset());
+  return date.toISOString().slice(0, 16);
+}
+
+function renderCommunityPosts() {
+  communityPostList.replaceChildren();
+  if (!communityPosts.length) {
+    communityPostStatus.textContent = "No community posts yet.";
+    return;
+  }
+
+  communityPosts.forEach((post) => {
+    const card = document.createElement("article");
+    card.className = "community-post";
+    card.append(textElement("p", "eyebrow", post.category));
+    card.append(textElement("h3", "", post.title));
+    if (post.event_at) {
+      card.append(textElement("p", "community-post-date", formatPostDate(post.event_at)));
+    }
+    card.append(textElement("p", "community-post-body", post.body));
+
+    if (isCommunityAdmin) {
+      const actions = document.createElement("div");
+      actions.className = "community-post-actions";
+      const editButton = textElement("button", "", "Edit");
+      editButton.type = "button";
+      editButton.addEventListener("click", () => {
+        editingCommunityPostId = post.id;
+        adminPostCategory.value = post.category;
+        adminPostTitle.value = post.title;
+        adminPostDate.value = dateInputValue(post.event_at);
+        adminPostBody.value = post.body;
+        adminPostHeading.textContent = "Edit community update";
+        adminPostSubmit.textContent = "Save changes";
+        adminPostCancel.hidden = false;
+        adminPostStatus.textContent = "";
+        adminPostPanel.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+
+      const deleteButton = textElement("button", "delete-post", "Delete");
+      deleteButton.type = "button";
+      deleteButton.addEventListener("click", async () => {
+        if (!window.confirm(`Delete "${post.title}"? This cannot be undone.`)) return;
+        deleteButton.disabled = true;
+        const { error } = await supabase.from("community_posts").delete().eq("id", post.id);
+        if (error) {
+          adminPostStatus.textContent = `Could not delete post: ${communitySetupError(error)}`;
+          deleteButton.disabled = false;
+          return;
+        }
+        adminPostStatus.textContent = "Post deleted.";
+        await loadCommunityPosts();
+      });
+      actions.append(editButton, deleteButton);
+      card.append(actions);
+    }
+    communityPostList.append(card);
+  });
+
+  communityPostStatus.textContent = `${communityPosts.length} community post${communityPosts.length === 1 ? "" : "s"}`;
+}
+
+async function loadCommunityPosts() {
+  const { data, error } = await supabase
+    .from("community_posts")
+    .select("id, category, title, body, event_at, created_at")
+    .order("event_at", { ascending: true, nullsFirst: false })
+    .order("created_at", { ascending: false });
+  if (error) {
+    communityPostStatus.textContent = `Could not load community posts: ${communitySetupError(error)}`;
+    return;
+  }
+  communityPosts = data;
+  renderCommunityPosts();
+}
+
+async function loadCommunityAdminAccess() {
+  if (!currentUser) {
+    isCommunityAdmin = false;
+    adminPostPanel.hidden = true;
+    renderCommunityPosts();
+    return;
+  }
+
+  const { data, error } = await supabase.rpc("is_community_admin");
+  if (error) {
+    isCommunityAdmin = false;
+    adminPostPanel.hidden = true;
+    adminPostStatus.textContent = `Could not check admin access: ${communitySetupError(error)}`;
+  } else {
+    isCommunityAdmin = data === true;
+    adminPostPanel.hidden = !isCommunityAdmin;
+    adminPostStatus.textContent = isCommunityAdmin ? "You can publish and manage community posts." : "";
+  }
+  renderCommunityPosts();
+}
+
+function resetAdminPostForm() {
+  editingCommunityPostId = null;
+  adminPostForm.reset();
+  adminPostHeading.textContent = "Publish a community update";
+  adminPostSubmit.textContent = "Publish update";
+  adminPostCancel.hidden = true;
+  adminPostDate.required = adminPostCategory.value !== "announcement";
+}
+
+function setAvatarPreview(path) {
+  const url = path ? publicAvatarUrl(path) : null;
+  profileAvatarPreview.hidden = !url;
+  if (url) profileAvatarPreview.src = url;
+  else profileAvatarPreview.removeAttribute("src");
+}
 
 function formatDuration(startedAt, endedAt) {
   const seconds = Math.max(
@@ -210,6 +460,173 @@ function updateSessionButtons() {
   startButton.disabled = Boolean(activeSession);
   endButton.disabled = !activeSession;
 }
+
+function textElement(tagName, className, text) {
+  const element = document.createElement(tagName);
+  if (className) element.className = className;
+  element.textContent = text;
+  return element;
+}
+
+function renderPlayerProfile(profile) {
+  const panel = document.createElement("article");
+  panel.className = "player-panel";
+
+  const header = document.createElement("div");
+  header.className = "player-profile-head";
+  const identity = document.createElement("div");
+  identity.className = "player-identity";
+  const avatarUrl = publicAvatarUrl(profile.avatar_path);
+  if (avatarUrl) {
+    const avatar = document.createElement("img");
+    avatar.className = "profile-avatar";
+    avatar.src = avatarUrl;
+    avatar.alt = `${profile.discord_username}'s profile picture`;
+    avatar.onerror = () => avatar.remove();
+    identity.append(avatar);
+  }
+  identity.append(textElement("h3", "", profile.discord_username));
+  header.append(identity);
+  header.append(textElement("span", "player-position", `#${profile.leaderboard_position}`));
+  panel.append(header);
+
+  const ranks = document.createElement("div");
+  ranks.className = "player-games";
+  ranks.append(textElement("span", "player-chip", `CURRENT · ${profile.current_rank}`));
+  ranks.append(textElement("span", "player-chip", `PREVIOUS · ${profile.previous_rank || "None"}`));
+  panel.append(ranks);
+
+  const games = document.createElement("div");
+  games.className = "player-games";
+  (profile.games || []).forEach((game) => games.append(textElement("span", "player-chip", game)));
+  panel.append(games);
+
+  const stats = document.createElement("dl");
+  stats.className = "player-stats";
+  [
+    ["Points", profile.points],
+    ["Recorded hours", profile.total_hours]
+  ].forEach(([label, value]) => {
+    const item = document.createElement("div");
+    item.append(textElement("dt", "", label));
+    item.append(textElement("dd", "", String(value)));
+    stats.append(item);
+  });
+  panel.append(stats);
+
+  const achievements = document.createElement("div");
+  achievements.className = "achievement-list";
+  (profile.achievements || []).forEach((achievement) => {
+    achievements.append(textElement("span", "achievement-chip", achievement));
+  });
+  if (!profile.achievements?.length) {
+    achievements.append(textElement("span", "hint", "No achievements yet — log your first hour."));
+  }
+  panel.append(achievements);
+  return panel;
+}
+
+async function loadLeaderboard() {
+  leaderboardStatus.textContent = "Loading player rankings…";
+  const { data, error } = await supabase.rpc("get_player_leaderboard");
+  if (error) {
+    leaderboardStatus.textContent = `Could not load player rankings: ${profileSetupError(error)}`;
+    return;
+  }
+
+  leaderboardList.replaceChildren();
+  if (!data.length) {
+    leaderboardStatus.textContent = "No player profiles yet. Log in to add the first one.";
+    return;
+  }
+
+  data.forEach((profile) => {
+    const item = document.createElement("li");
+    item.append(renderPlayerProfile(profile));
+    leaderboardList.append(item);
+  });
+  leaderboardStatus.textContent = `${data.length} player${data.length === 1 ? "" : "s"} ranked`;
+}
+
+async function loadMyPlayerProfile() {
+  if (!currentUser) return;
+
+  const { data, error } = await supabase.rpc("get_my_player_profile");
+  if (error) {
+    myPlayerProfile.replaceChildren(
+      textElement("p", "eyebrow", "YOUR STATS"),
+      textElement("h3", "", `Could not load your profile: ${profileSetupError(error)}`)
+    );
+    return;
+  }
+
+  if (!data.length) {
+    myPlayerProfile.replaceChildren(
+      textElement("p", "eyebrow", "YOUR STATS"),
+      textElement("h3", "", "Your profile is ready to create."),
+      textElement("p", "", "Save your Discord username and games above to join the leaderboard.")
+    );
+    return;
+  }
+
+  myPlayerProfile.replaceChildren(
+    textElement("p", "eyebrow", "YOUR STATS"),
+    renderPlayerProfile(data[0])
+  );
+}
+
+async function loadOwnedProfile() {
+  const { data, error } = await supabase
+    .from("player_profiles")
+    .select("discord_username, games, avatar_path, current_rank, previous_rank")
+    .eq("user_id", currentUser.id)
+    .maybeSingle();
+
+  if (error) {
+    profileStatus.textContent = `Could not load your profile: ${profileSetupError(error)}`;
+    return;
+  }
+
+  profileExists = Boolean(data);
+  if (data) {
+    profileDiscordInput.value = data.discord_username;
+    profileCurrentRank.value = data.current_rank;
+    profilePreviousRank.value = data.previous_rank || "";
+    profileAvatarPath = data.avatar_path;
+    setAvatarPreview(profileAvatarPath);
+    Array.from(profileGamesSelect.options).forEach((option) => {
+      option.selected = data.games.includes(option.value);
+    });
+  } else {
+    profileForm.reset();
+    profileAvatarPath = null;
+    setAvatarPreview(null);
+  }
+}
+
+profileAvatarInput.addEventListener("change", () => {
+  const file = profileAvatarInput.files?.[0] ?? null;
+  pendingAvatarFile = file;
+  if (avatarPreviewUrl) URL.revokeObjectURL(avatarPreviewUrl);
+  avatarPreviewUrl = null;
+
+  if (!file) {
+    setAvatarPreview(profileAvatarPath);
+    return;
+  }
+  if (!allowedAvatarTypes.has(file.type) || file.size > 5 * 1024 * 1024) {
+    pendingAvatarFile = null;
+    profileAvatarInput.value = "";
+    profileStatus.textContent = "Choose a PNG, JPG, or WebP image no larger than 5 MB.";
+    setAvatarPreview(profileAvatarPath);
+    return;
+  }
+
+  avatarPreviewUrl = URL.createObjectURL(file);
+  profileAvatarPreview.src = avatarPreviewUrl;
+  profileAvatarPreview.hidden = false;
+  profileStatus.textContent = "";
+});
 
 async function loadActiveSession() {
   const { data, error } = await supabase
@@ -236,17 +653,135 @@ async function showUser(user) {
   loginForm.hidden = Boolean(user);
   createButton.hidden = Boolean(user);
   sessionPanel.hidden = !user;
+  profileForm.hidden = !user;
+  profileAccessNote.hidden = Boolean(user);
   accountTrigger.textContent = user ? "ACCOUNT ↗" : "LOG IN ↗";
 
   if (user) {
     accountNote.textContent = "";
-    await loadActiveSession();
+    profileStatus.textContent = "";
+    await Promise.all([
+      loadActiveSession(),
+      loadOwnedProfile(),
+      loadMyPlayerProfile(),
+      loadCommunityAdminAccess()
+    ]);
   } else {
     activeSession = null;
+    profileExists = false;
+    isCommunityAdmin = false;
     sessionStatus.textContent = "";
+    profileStatus.textContent = "";
+    adminPostPanel.hidden = true;
+    renderCommunityPosts();
+    myPlayerProfile.replaceChildren(
+      textElement("p", "eyebrow", "YOUR STATS"),
+      textElement("h3", "", "Sign in to view your player profile.")
+    );
     updateSessionButtons();
   }
 }
+
+profileForm.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  if (!currentUser) return;
+
+  const discordUsername = profileDiscordInput.value.trim();
+  const games = Array.from(profileGamesSelect.selectedOptions, (option) => option.value);
+  const currentRank = profileCurrentRank.value;
+  const previousRank = profilePreviousRank.value || null;
+  const avatarFile = pendingAvatarFile;
+  if (!discordUsername || !games.length || !currentRank) {
+    profileStatus.textContent = "Enter your Discord username, choose your current rank, and select at least one game.";
+    return;
+  }
+
+  profileSaveButton.disabled = true;
+  profileStatus.textContent = "Saving profile…";
+  let avatarPath = profileAvatarPath;
+  if (avatarFile) {
+    const extension = avatarFile.type === "image/png" ? "png" : avatarFile.type === "image/webp" ? "webp" : "jpg";
+    avatarPath = `${currentUser.id}/${crypto.randomUUID()}.${extension}`;
+    const { error: uploadError } = await supabase.storage
+      .from(avatarBucket)
+      .upload(avatarPath, avatarFile, { contentType: avatarFile.type, upsert: false });
+    if (uploadError) {
+      profileStatus.textContent = `Could not upload profile picture: ${profileSetupError(uploadError)}`;
+      profileSaveButton.disabled = false;
+      return;
+    }
+  }
+
+  const profile = {
+    discord_username: discordUsername,
+    games,
+    current_rank: currentRank,
+    previous_rank: previousRank,
+    avatar_path: avatarPath
+  };
+  const result = profileExists
+    ? await supabase.from("player_profiles").update(profile).eq("user_id", currentUser.id)
+    : await supabase.from("player_profiles").insert(profile);
+  if (result.error) {
+    profileStatus.textContent = `Could not save your profile: ${profileSetupError(result.error)}`;
+    profileSaveButton.disabled = false;
+    return;
+  }
+
+  profileExists = true;
+  profileAvatarPath = avatarPath;
+  pendingAvatarFile = null;
+  profileAvatarInput.value = "";
+  if (avatarPreviewUrl) URL.revokeObjectURL(avatarPreviewUrl);
+  avatarPreviewUrl = null;
+  setAvatarPreview(profileAvatarPath);
+  profileStatus.textContent = "Profile saved.";
+  await Promise.all([loadLeaderboard(), loadMyPlayerProfile()]);
+  profileSaveButton.disabled = false;
+});
+
+adminPostCategory.addEventListener("change", () => {
+  adminPostDate.required = adminPostCategory.value !== "announcement";
+});
+
+adminPostCancel.addEventListener("click", () => {
+  resetAdminPostForm();
+  adminPostStatus.textContent = "Edit cancelled.";
+});
+
+adminPostForm.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  if (!currentUser || !isCommunityAdmin) {
+    adminPostStatus.textContent = "Only an authorized community admin can publish posts.";
+    return;
+  }
+
+  const eventAt = adminPostDate.value
+    ? new Date(adminPostDate.value).toISOString()
+    : null;
+  const post = {
+    category: adminPostCategory.value,
+    title: adminPostTitle.value.trim(),
+    body: adminPostBody.value.trim(),
+    event_at: eventAt
+  };
+
+  adminPostSubmit.disabled = true;
+  adminPostStatus.textContent = editingCommunityPostId ? "Saving changes…" : "Publishing update…";
+  const result = editingCommunityPostId
+    ? await supabase.from("community_posts").update(post).eq("id", editingCommunityPostId)
+    : await supabase.from("community_posts").insert(post);
+  if (result.error) {
+    adminPostStatus.textContent = `Could not save post: ${communitySetupError(result.error)}`;
+    adminPostSubmit.disabled = false;
+    return;
+  }
+
+  resetAdminPostForm();
+  adminPostStatus.textContent = "Community post published.";
+  await loadCommunityPosts();
+  adminPostSubmit.disabled = false;
+});
 
 loginForm.addEventListener("submit", async (event) => {
   event.preventDefault();
@@ -302,6 +837,7 @@ startButton.addEventListener("click", async () => {
   activeSession = data;
   sessionStatus.textContent = `Session started ${new Date(data.started_at).toLocaleString()}`;
   updateSessionButtons();
+  await Promise.all([loadLeaderboard(), loadMyPlayerProfile()]);
 });
 
 endButton.addEventListener("click", async () => {
@@ -325,6 +861,7 @@ endButton.addEventListener("click", async () => {
   activeSession = null;
   sessionStatus.textContent = `Session ended. Recorded ${duration}.`;
   updateSessionButtons();
+  await Promise.all([loadLeaderboard(), loadMyPlayerProfile()]);
 });
 
 logoutButton.addEventListener("click", async () => {
@@ -344,6 +881,7 @@ logoutButton.addEventListener("click", async () => {
 });
 
 const { data, error } = await supabase.auth.getSession();
+await Promise.all([loadLeaderboard(), loadCommunityPosts()]);
 if (error) {
   accountNote.textContent = error.message;
 } else {
